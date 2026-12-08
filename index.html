@@ -3,1430 +3,617 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soham Wadekar | AI & ML Engineer • Data Analyst • AI Automation Engineer</title>
-  <meta name="description" content="Portfolio of Soham Wadekar — Computer Science (AI & ML) student with 8.4 CGPA, ICAHTE-2026 Research Award Winner, 17x National Robotics & Innovation Champion, and builder of intelligent AI systems, analytics pipelines, and AI workflow automation.">
-  <meta name="keywords" content="Soham Wadekar, AI Automation Engineer, Machine Learning, Data Analyst, Workflow Automation, n8n, Python, SQL, Jaipur, Portfolio">
+  <title>Soham Wadekar | AI & ML Engineer • Data Analyst • AI Automation</title>
+  <meta name="description" content="Soham Wadekar — AI & ML engineer, data analyst and automation builder from Jaipur. Watch the demo of Job Application Autopilot, a full-stack job-search agent, plus LLM pipelines, clinical OCR and SQL analytics projects.">
   <meta name="author" content="Soham Wadekar">
+  <meta name="theme-color" content="#0b0b0a">
+  <meta name="color-scheme" content="dark light">
 
-  <!-- Open Graph Meta -->
-  <meta property="og:title" content="Soham Wadekar | AI & ML Engineer • Data Analyst • AI Automation Engineer">
-  <meta property="og:description" content="Explore selected projects in AI/ML, Data Analytics, and Workflow Automation by Soham Wadekar.">
-  <meta property="og:image" content="Soham%20new%20Cutout%20Colored.png">
+  <meta property="og:title" content="Soham Wadekar | AI & ML Engineer • Data Analyst">
+  <meta property="og:description" content="Watch the 2:40 demo of Job Application Autopilot, and explore LLM, OCR, analytics and automation projects.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Soham Wadekar next to a screenshot of the Job Application Autopilot dashboard">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Soham Wadekar | AI & ML Engineer • Data Analyst">
+  <meta name="twitter:description" content="Watch the 2:40 demo of Job Application Autopilot, and explore LLM, OCR, analytics and automation projects.">
+  <meta name="twitter:image" content="assets/og-image.jpg">
 
-  <!-- Google Fonts: Bebas Neue (Hero Condensed Title), Plus Jakarta Sans (Editorial Body), JetBrains Mono (Tech/Metrics) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Soham Wadekar",
+    "jobTitle": "AI & ML Engineer, Data Analyst, AI Automation Engineer",
+    "email": "mailto:shwadekar10@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Jaipur", "addressRegion": "Rajasthan", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Engineering and Management, Jaipur" },
+    "knowsAbout": ["Machine Learning", "Generative AI", "Data Analytics", "SQL", "Workflow Automation", "Python", "FastAPI"],
+    "sameAs": ["https://github.com/STARBORN-10", "https://www.linkedin.com/in/soham-wadekar-76bb3a286"]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp" href="assets/portrait-640.webp" imagesrcset="assets/portrait-420.webp 420w, assets/portrait-640.webp 640w, assets/portrait-1015.webp 1015w" imagesizes="(max-width: 900px) 80vw, 460px">
 
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231A56DB'/><text x='50%' y='65%' font-family='sans-serif' font-size='42' font-weight='900' fill='white' text-anchor='middle'>SHW</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23c6f432'/><text x='50' y='74' font-family='Georgia,serif' font-size='78' fill='%230b0b0a' text-anchor='middle'>S</text></svg>"><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23A78BFA'/><stop offset='1' stop-color='%2338E1F0'/></linearGradient></defs><rect width='100' height='100' rx='26' fill='%2305070D'/><rect x='4' y='4' width='92' height='92' rx='23' fill='none' stroke='url(%23g)' stroke-width='6'/><text x='50' y='66' font-family='sans-serif' font-size='46' font-weight='800' fill='url(%23g)' text-anchor='middle'>S</text></svg>">
 </head>
-<body data-theme="light">
+<body data-theme="dark">
 
-  <!-- Subtle noise overlay for luxury editorial paper feel -->
-  <div class="editorial-grain"></div>
-
-  <!-- Custom Cursor / Spotlight follower -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-outline" id="cursorOutline"></div>
-
-  <!-- Toast Notification Container -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
-  <!-- TOP EDITORIAL BAR (Updated with SHW monogram & Blue Accents) -->
-  <header class="editorial-topbar" id="topBar">
-    <div class="topbar-inner">
-      <div class="topbar-left">
-        <span class="pulse-indicator"></span>
-        <span class="topbar-text">ENGINEERING INTELLIGENT SYSTEMS &amp; DATA PIPELINES</span>
-      </div>
+  <!-- ========================= HEADER ========================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Soham Wadekar, back to top">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">Soham Wadekar</span>
+      </a>
 
-      <div class="topbar-center">
-        <a href="#hero" class="monogram-logo" aria-label="Soham Wadekar Homepage">
-          <span class="mono-letter">SHW</span>
-        </a>
-      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="#autopilot" class="nav-link" data-section="autopilot">Autopilot</a>
+        <a href="#work" class="nav-link" data-section="work">Work</a>
+        <a href="#toolkit" class="nav-link" data-section="toolkit">Toolkit</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#honors" class="nav-link" data-section="honors">Honors</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
 
-      <div class="topbar-right">
-        <span class="topbar-meta">PORTFOLIO 2026</span>
-        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode" title="Toggle theme">
-          <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-          <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <div class="header-actions">
+        <button class="icon-pill palette-trigger" id="paletteTrigger" aria-haspopup="dialog" aria-label="Open quick navigation (Ctrl+K)">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Search</span><kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light / dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn-sm btn-primary header-cta" href="#contact">Hire me</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- QUICK FLOATING NAV -->
-  <nav class="floating-nav" id="floatingNav">
-    <a href="#hero" class="fnav-link active" data-section="hero">Overview</a>
-    <a href="#projects" class="fnav-link" data-section="projects">Projects</a>
-    <a href="#skills-impact" class="fnav-link" data-section="skills-impact">Skills &amp; Impact</a>
-    <a href="#experience" class="fnav-link" data-section="experience">Experience</a>
-    <a href="#awards" class="fnav-link" data-section="awards">17x Honors</a>
-    <a href="#connect" class="fnav-link" data-section="connect">Connect</a>
-  </nav>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#autopilot">Autopilot demo</a>
+      <a href="#work">Work</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="https://drive.google.com/file/d/1HkItkV9fam0VU-RiAfXGUH90CFWFBnGW/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View résumé ↗</a>
+  </div>
 
-  <main class="page-container">
+  <main id="main">
 
-    <!-- ==================== HERO SECTION ==================== -->
-    <section class="hero-section" id="hero">
-      <div class="hero-grid">
-        
-        <!-- Left Column: Typography & Bio -->
-        <div class="hero-text-col">
-          <div class="hero-badge-wrap">
-            <span class="hero-status-pill">
-              <span class="status-dot"></span> Available for Roles &amp; Collaborations
-            </span>
-          </div>
+    <!-- ========================= HERO ========================= -->
+    <section class="hero" id="top">
+      <div class="container hero-wrap">
+        <div class="masthead">
+          <span>Portfolio <b>Vol. 01</b> &middot; 2026</span>
+          <span class="mh-mid">AI &amp; ML Engineer &middot; Data Analyst &middot; Automation</span>
+          <span class="status-pill"><span class="status-dot"></span>Open to full-time roles &middot; Jaipur, India</span>
+        </div>
 
-          <h1 class="hero-display-name">
-            <span class="name-line">SOHAM</span>
-            <span class="name-line">WADEKAR</span>
-          </h1>
-
-          <p class="hero-kicker">
-            AI &amp; ML ENGINEER • DATA ANALYST • AI AUTOMATION ENGINEER
-          </p>
-
-          <p class="hero-bio">
-            Final-year B.Tech student in Computer Science (AI &amp; ML) with a versatile technical background spanning software development, AI/ML, data analytics, Generative AI, and workflow automation. Experienced in building end-to-end solutions using Python, SQL, APIs, modern frameworks, LLMs, and automation platforms. Adaptable and curious, with a passion for exploring emerging technologies, solving real-world problems, and turning innovative ideas into practical, intelligent solutions.
-          </p>
-
-          <div class="hero-accent-dash"></div>
-
-          <!-- Hero Action Links -->
-          <div class="hero-actions">
-            <a href="#projects" class="btn-primary">
-              <span>Selected Projects</span>
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <div class="hero-stage">
+          <h1 class="hero-name"><span class="hn-1">Soham</span><span class="hn-2">Wadekar</span></h1>
+          <figure class="portrait-stage" id="portraitStage">
+            <span class="disc" aria-hidden="true"></span>
+            <img src="assets/portrait-640.webp"
+                 srcset="assets/portrait-420.webp 420w, assets/portrait-640.webp 640w, assets/portrait-1015.webp 1015w"
+                 sizes="(max-width: 900px) 70vw, 420px" width="1015" height="1549"
+                 alt="Portrait of Soham Wadekar" class="portrait-img" fetchpriority="high" decoding="async">
+            <a class="spin-badge" href="#autopilot" aria-label="Jump to the Autopilot demo">
+              <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ring" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#ring" startOffset="0">Watch the demo &#10022; 2:40 &#10022; Autopilot &#10022; Watch the demo &#10022; 2:40 &#10022;</textPath></text></svg>
+              <span class="spin-arrow">&darr;</span>
             </a>
-            <a href="https://drive.google.com/file/d/1HkItkV9fam0VU-RiAfXGUH90CFWFBnGW/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="viewResumeHero">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-              <span>View Resume</span>
-            </a>
-            <a href="#connect" class="btn-ghost">Let's Connect</a>
-          </div>
-
-          <!-- Quick Highlight Micro-badges -->
-          <div class="hero-highlights">
-            <div class="highlight-chip">
-              <span class="chip-accent">8.4</span>
-              <span class="chip-label">CGPA (CS &amp; ML)</span>
-            </div>
-            <div class="highlight-chip">
-              <span class="chip-accent">17x Honors</span>
-              <span class="chip-label">National Podiums</span>
-            </div>
-            <div class="highlight-chip">
-              <span class="chip-accent">100K+</span>
-              <span class="chip-label">Data Records Cleaned</span>
-            </div>
-            <div class="highlight-chip">
-              <span class="chip-accent">IIT Delhi • Ropar • Bombay</span>
-              <span class="chip-label">RoboWar Champion</span>
-            </div>
-          </div>
+            <figcaption class="fig-cap">Fig. 01 &mdash; the author, Jaipur</figcaption>
+          </figure>
         </div>
 
-        <!-- Right Column: Signature Editorial Blue Portrait Graphic with Dynamic 17-Achievement Floating Badges -->
-        <div class="hero-visual-col">
-          <div class="portrait-stage" id="portraitStage">
-            <!-- Background Blue Circle Graphic (Refined Royal Sapphire Blue) -->
-            <div class="hero-circle" id="heroCircle">
-              <div class="hero-glow"></div>
-            </div>
-
-            <!-- Profile Picture Cutout / Portrait Container -->
-            <div class="portrait-wrapper">
-              <img 
-                src="Soham%20new%20Cutout%20Colored.png"
-                alt="Soham Wadekar — AI & ML Engineer" 
-                class="portrait-img"
-                id="mainPortraitImg"
-                onerror="this.src='Soham%20new%20Cutout%20Colored.png'"
-              >
-            </div>
-
-            <!-- DYNAMIC FLOATING ACHIEVEMENT CARDS (Cycling through the 17 achievements provided by user) -->
-            <div class="floating-badge badge-top-left" id="heroBadge1" data-tilt-speed="0.05">
-              <span class="fbadge-icon" id="heroBadge1Icon">🥇</span>
-              <div class="fbadge-text">
-                <strong id="heroBadge1Title">ADVItya — IIT Ropar</strong>
-                <span id="heroBadge1Sub">1st Place — Robowar • 2025</span>
-              </div>
-            </div>
-
-            <div class="floating-badge badge-bottom-right" id="heroBadge2" data-tilt-speed="0.08">
-              <span class="fbadge-icon" id="heroBadge2Icon">🥈</span>
-              <div class="fbadge-text">
-                <strong id="heroBadge2Title">ICAHTE — UEM Jaipur</strong>
-                <span id="heroBadge2Sub">2nd Prize — Research • 2026</span>
-              </div>
-            </div>
-
-            <div class="floating-badge badge-top-right" id="heroBadge3" data-tilt-speed="0.06">
-              <span class="fbadge-icon" id="heroBadge3Icon">🏆</span>
-              <div class="fbadge-text">
-                <strong id="heroBadge3Title">Techfest — IIT Bombay</strong>
-                <span id="heroBadge3Sub">Team Nemesis × Team Xenon • 2026</span>
-              </div>
-            </div>
-
-            <!-- Achievements Ticker Controller Badge -->
-            <div class="floating-badge badge-bottom-left" id="heroBadgeController">
-              <span class="fbadge-icon">⚡</span>
-              <div class="fbadge-text">
-                <strong id="tickerCounterText">Honor 1 of 17</strong>
-                <span>Auto-Cycling Podium Wins</span>
-              </div>
-              <div class="ticker-buttons">
-                <button class="ticker-btn" id="tickerPrevBtn" title="Previous Achievement">&larr;</button>
-                <button class="ticker-btn" id="tickerNextBtn" title="Next Achievement">&rarr;</button>
-              </div>
-            </div>
-
-            <!-- Portrait Mode Toggle (Editorial B&W vs Vibrant Color) -->
-            <div class="portrait-mode-switcher">
-              <button class="pmode-btn active" id="btnModeBw" title="Editorial Monochrome Mode">Editorial</button>
-              <button class="pmode-btn" id="btnModeColor" title="Natural Color Mode">Vibrant</button>
+        <div class="hero-lower">
+          <div class="hero-copy">
+            <p class="hero-statement">I turn messy data into <mark>working AI&nbsp;systems</mark>.</p>
+            <p class="hero-lede">Final-year B.Tech student (AI &amp; ML) building LLM pipelines, clinical OCR, SQL analytics and workflow automation, from a Make.com prototype to a full-stack job-search agent. <strong>2nd Prize at ICAHTE-2026</strong> for MediSense.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg" id="heroPlay" type="button">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Watch the Autopilot demo
+                <span class="btn-meta">2:40</span>
+              </button>
+              <a class="btn btn-ghost btn-lg" href="#work">Browse projects</a>
+              <a class="link-arrow" href="https://drive.google.com/file/d/1HkItkV9fam0VU-RiAfXGUH90CFWFBnGW/view?usp=drive_link" target="_blank" rel="noopener noreferrer">R&eacute;sum&eacute; <span aria-hidden="true">&nearr;</span></a>
             </div>
           </div>
+          <dl class="hero-metrics">
+            <div><dt>CGPA</dt><dd><span class="count" data-count="8.4" data-decimals="1">8.4</span></dd></div>
+            <div><dt>Records analyzed</dt><dd><span class="count" data-count="100" data-suffix="K+">100K+</span></dd></div>
+            <div><dt>Honors</dt><dd><span class="count" data-count="17">17</span></dd></div>
+            <div><dt>Projects</dt><dd><span class="count" data-count="8">8</span></dd></div>
+          </dl>
         </div>
 
+        <div class="live-strip" role="status" aria-live="off">
+          <span class="live-label"><i></i>Autopilot &middot; live run</span>
+          <strong id="liveStatus">Fetching 6 sources in parallel&hellip;</strong>
+          <span class="live-bar"><b id="liveBar"></b></span>
+        </div>
       </div>
-    </section>
 
-    <!-- SECTION DIVIDER -->
-    <hr class="section-divider">
-
-    <!-- ==================== SELECTED PROJECTS SECTION ==================== -->
-    <section class="projects-section" id="projects">
-      <div class="projects-layout">
-        
-        <!-- Left Side: Section Intro & Filter -->
-        <div class="projects-sidebar">
-          <div class="sticky-sidebar-content">
-            <h2 class="section-title">SELECTED<br>PROJECTS</h2>
-            <p class="section-desc">
-              A selection of work that reflects strategy, clarity, and impact — spanning Generative AI, intelligent automation, data analytics, and IoT engineering.
-            </p>
-
-            <div class="project-filter-pills" id="projectFilters" role="tablist">
-              <button class="filter-pill active" data-filter="all" role="tab">All Projects <span class="count-tag">8</span></button>
-              <button class="filter-pill" data-filter="analytics" role="tab">Data Analytics &amp; SQL <span class="count-tag">3</span></button>
-              <button class="filter-pill" data-filter="ai-ml" role="tab">AI &amp; LLMs <span class="count-tag">2</span></button>
-              <button class="filter-pill" data-filter="automation" role="tab">Automation <span class="count-tag">2</span></button>
-              <button class="filter-pill" data-filter="iot" role="tab">IoT &amp; Hardware <span class="count-tag">1</span></button>
-            </div>
-
-            <a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer" class="view-all-projects-link">
-              <span>VIEW ALL ON GITHUB</span>
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Right Side: Projects Grid (Clean card showcase matching reference) -->
-        <div class="projects-grid" id="projectsGrid">
-
-          <!-- 01 JOB APPLICATION AUTOPILOT -->
-          <article class="project-card" data-category="automation" data-id="autopilot">
-            <div class="project-header">
-              <span class="project-num">01</span>
-              <div class="project-title-group">
-                <h3 class="project-name">JOB APPLICATION AUTOPILOT</h3>
-                <span class="project-subtitle">AI Job Discovery &amp; Application Automation Engine</span>
-              </div>
-            </div>
-            
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device phone-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">MAKE.COM WORKFLOW</span>
-                    <span class="mock-tag">Gemini + Telegram</span>
-                  </div>
-                  <div class="mock-body flex-center">
-                    <div class="workflow-nodes">
-                      <div class="wf-node rss"><span>IndianAPI Job Fetch</span></div>
-                      <div class="wf-arrow">&darr;</div>
-                      <div class="wf-node ai"><span>Gemini Resume Match</span></div>
-                      <div class="wf-arrow">&darr;</div>
-                      <div class="wf-node sheets"><span>Telegram Bot Alert</span></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10/Job-Application-Autopilot" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View Job Application Autopilot on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              Developed an AI-powered Job Application Autopilot using Make.com, IndianAPI, Google Gemini, Google Sheets, and Telegram Bot. Automates job fetching, AI-based resume matching and relevance scoring, and personalized cover letter generation for each job.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge highlight-badge">⚡ Autonomous AI Career Agent</span>
-              <span class="meta-badge">Make.com</span>
-              <span class="meta-badge">Google Gemini</span>
-              <span class="meta-badge">Telegram Bot</span>
-              <span class="meta-badge">Google Sheets API</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('autopilot')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10/Job-Application-Autopilot" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="Job Application Autopilot GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 02 MEDISENSE -->
-          <article class="project-card" data-category="ai-ml" data-id="medisense">
-            <div class="project-header">
-              <span class="project-num">02</span>
-              <div class="project-title-group">
-                <h3 class="project-name">MEDISENSE</h3>
-                <span class="project-subtitle">AI Medical Report Analyzer &amp; Clinical OCR</span>
-              </div>
-            </div>
-            
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device tablet-frame">
-                <div class="device-notch"></div>
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">MEDISENSE v2.4</span>
-                    <span class="mock-tag">Ollama + LLaMA 3</span>
-                  </div>
-                  <div class="mock-body">
-                    <div class="mock-metric-row">
-                      <div class="mock-metric-card">
-                        <span class="m-val">98.2%</span>
-                        <span class="m-lbl">OCR Accuracy</span>
-                      </div>
-                      <div class="mock-metric-card">
-                        <span class="m-val">&lt; 1.4s</span>
-                        <span class="m-lbl">Inference Latency</span>
-                      </div>
-                    </div>
-                    <div class="mock-chart-line">
-                      <div class="mock-chart-bar" style="height: 45%;"></div>
-                      <div class="mock-chart-bar" style="height: 70%;"></div>
-                      <div class="mock-chart-bar active" style="height: 90%;"></div>
-                      <div class="mock-chart-bar" style="height: 60%;"></div>
-                      <div class="mock-chart-bar" style="height: 85%;"></div>
-                    </div>
-                    <div class="mock-summary-box">
-                      <p>“Patient blood count parameters parsed. LLaMA 3 clinical interpretation generated for patient portal.”</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10/medical_report_analyzer" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View MediSense on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              Healthcare data pipeline extracting, cleaning, and structuring clinical parameters from scanned lab reports using OCR, OpenCV, and FastAPI. Synthesizes medical jargon into patient-comprehensible summaries using local LLaMA 3.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge highlight-badge">🏆 2nd Prize @ ICAHTE-2026</span>
-              <span class="meta-badge">React.js</span>
-              <span class="meta-badge">FastAPI</span>
-              <span class="meta-badge">EasyOCR</span>
-              <span class="meta-badge">LLaMA 3</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('medisense')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10/medical_report_analyzer" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="MediSense GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 03 INVOICE INTELLIGENCE SYSTEM -->
-          <article class="project-card" data-category="analytics" data-id="invoice">
-            <div class="project-header">
-              <span class="project-num">03</span>
-              <div class="project-title-group">
-                <h3 class="project-name">INVOICE INTELLIGENCE</h3>
-                <span class="project-subtitle">ETL Pipeline &amp; Anomaly Detection</span>
-              </div>
-            </div>
-
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device laptop-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">INVOICE AUDIT ETL</span>
-                    <span class="mock-tag">Streamlit + SQL</span>
-                  </div>
-                  <div class="mock-body">
-                    <div class="mock-metric-row">
-                      <div class="mock-metric-card">
-                        <span class="m-val">94.6%</span>
-                        <span class="m-lbl">Anomaly Flagging</span>
-                      </div>
-                      <div class="mock-metric-card">
-                        <span class="m-val">$182K</span>
-                        <span class="m-lbl">Discrepancy Catch</span>
-                      </div>
-                    </div>
-                    <div class="mock-table-lines">
-                      <div class="mock-t-row header"><span>INV-ID</span><span>VENDOR</span><span>RISK</span></div>
-                      <div class="mock-t-row alert"><span>#8841</span><span>Apex Freight</span><span class="badge-flag">High Bias</span></div>
-                      <div class="mock-t-row"><span>#8842</span><span>Metro Log</span><span class="badge-ok">Passed</span></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10/-Invoice-Intelligence-System" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View Invoice Intelligence on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              SQL-backed ETL system and Streamlit dashboard built for automated invoice parsing, statistical anomaly detection to flag irregular billing, and a machine learning regression model to predict freight costs based on shipment metrics.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge">Python</span>
-              <span class="meta-badge">SQL / SQLite</span>
-              <span class="meta-badge">Scikit-learn</span>
-              <span class="meta-badge">Streamlit</span>
-              <span class="meta-badge">ETL</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('invoice')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10/-Invoice-Intelligence-System" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="Invoice Intelligence GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 04 TECHPLUS AI -->
-          <article class="project-card" data-category="automation" data-id="techplusai">
-            <div class="project-header">
-              <span class="project-num">04</span>
-              <div class="project-title-group">
-                <h3 class="project-name">TECHPLUS AI</h3>
-                <span class="project-subtitle">Autonomous News Automation &amp; LLM Digest</span>
-              </div>
-            </div>
-
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device phone-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">n8n WORKFLOW</span>
-                    <span class="mock-tag">Groq API</span>
-                  </div>
-                  <div class="mock-body flex-center">
-                    <div class="workflow-nodes">
-                      <div class="wf-node rss"><span>RSS Feed Stream</span></div>
-                      <div class="wf-arrow">&darr;</div>
-                      <div class="wf-node ai"><span>LLaMA 3 (Groq API)</span></div>
-                      <div class="wf-arrow">&darr;</div>
-                      <div class="wf-node sheets"><span>Google Sheets API</span></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10/TechPlusAI---Daily-Tech-News-Automation" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View TechPlus AI on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              End-to-end autonomous content pipeline orchestrated via n8n and Make.com. Monitors global RSS feeds, triggers webhook-based filtering, summarizes technical breakthroughs using Groq API (LLaMA 3), and logs structured records directly to Google Sheets.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge">n8n</span>
-              <span class="meta-badge">Make.com</span>
-              <span class="meta-badge">Groq API</span>
-              <span class="meta-badge">Google Sheets API</span>
-              <span class="meta-badge">Webhooks</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('techplusai')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10/TechPlusAI---Daily-Tech-News-Automation" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="TechPlus AI GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 05 RETAIL ANALYTICS 100K TRANSACTIONS -->
-          <article class="project-card" data-category="analytics" data-id="retail">
-            <div class="project-header">
-              <span class="project-num">05</span>
-              <div class="project-title-group">
-                <h3 class="project-name">RETAIL PIPELINE &amp; KPI DASHBOARD</h3>
-                <span class="project-subtitle">100,000+ Multi-Category Transaction Engine</span>
-              </div>
-            </div>
-
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device tablet-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">RETAIL BI DASHBOARD</span>
-                    <span class="mock-tag">$39.3M Volume</span>
-                  </div>
-                  <div class="mock-body">
-                    <div class="mock-metric-row">
-                      <div class="mock-metric-card">
-                        <span class="m-val">100K+</span>
-                        <span class="m-lbl">Transactions</span>
-                      </div>
-                      <div class="mock-metric-card">
-                        <span class="m-val">19.34%</span>
-                        <span class="m-lbl">Avg. Margin</span>
-                      </div>
-                    </div>
-                    <div class="mock-cat-bars">
-                      <div class="cat-bar-item"><span class="cat-name">Electronics</span><div class="bar-fill" style="width: 82%;"></div></div>
-                      <div class="cat-bar-item"><span class="cat-name">Apparel</span><div class="bar-fill" style="width: 64%;"></div></div>
-                      <div class="cat-bar-item"><span class="cat-name">Home Living</span><div class="bar-fill" style="width: 49%;"></div></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/yogeshsince2023/UrbanNest-Lifestyle-Store" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View UrbanNest Lifestyle Store on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              End-to-end SQL, Python, and Excel pipeline processing 100,000+ retail orders across 8 product categories for Renu Sharma Foundation. Surfaced $39.3M in revenue, optimized inventory reconciliation, and built executive KPI dashboards.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge">SQL (CTEs &amp; Joins)</span>
-              <span class="meta-badge">Python (Pandas)</span>
-              <span class="meta-badge">Power BI / Excel</span>
-              <span class="meta-badge">KPI Analytics</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('retail')">Deep Dive Details</button>
-              <a href="https://github.com/yogeshsince2023/UrbanNest-Lifestyle-Store" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="UrbanNest Lifestyle Store GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 06 LOAN DEFAULT RISK PREDICTOR -->
-          <article class="project-card" data-category="ai-ml" data-id="loandefault">
-            <div class="project-header">
-              <span class="project-num">06</span>
-              <div class="project-title-group">
-                <h3 class="project-name">LOAN DEFAULT RISK PREDICTOR</h3>
-                <span class="project-subtitle">Credit Risk Classification &amp; ML Pipeline</span>
-              </div>
-            </div>
-
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device tablet-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">CREDIT RISK MODEL</span>
-                    <span class="mock-tag">Scikit-learn</span>
-                  </div>
-                  <div class="mock-body">
-                    <div class="mock-metric-row">
-                      <div class="mock-metric-card">
-                        <span class="m-val">89.4%</span>
-                        <span class="m-lbl">ROC-AUC</span>
-                      </div>
-                      <div class="mock-metric-card">
-                        <span class="m-val">0.86</span>
-                        <span class="m-lbl">F1-Score</span>
-                      </div>
-                    </div>
-                    <div class="mock-roc-curve">
-                      <svg viewBox="0 0 200 80" class="mini-svg-chart">
-                        <path d="M10 70 Q 40 20, 190 10" fill="none" stroke="#1A56DB" stroke-width="3"/>
-                        <path d="M10 70 L 190 10" fill="none" stroke="#555" stroke-dasharray="3,3" stroke-width="1"/>
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10/Loan-Default-Risk-Predictor" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View Loan Default Risk Predictor on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              Predictive financial risk pipeline implementing exploratory data analysis, class rebalancing, feature scaling, and ensemble models (Random Forest, Gradient Boosting) to forecast credit delinquency with high sensitivity.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge">Python</span>
-              <span class="meta-badge">Scikit-learn</span>
-              <span class="meta-badge">Pandas / NumPy</span>
-              <span class="meta-badge">Classification ML</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('loandefault')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10/Loan-Default-Risk-Predictor" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="Loan Default Risk Predictor GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 07 THIRSTCHECK PRO -->
-          <article class="project-card" data-category="iot" data-id="thirstcheck">
-            <div class="project-header">
-              <span class="project-num">07</span>
-              <div class="project-title-group">
-                <h3 class="project-name">THIRSTCHECK PRO</h3>
-                <span class="project-subtitle">IoT Real-Time Hydration Telemetry</span>
-              </div>
-            </div>
-
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device phone-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">ESP32 + FIREBASE</span>
-                    <span class="mock-tag">Live Sensor</span>
-                  </div>
-                  <div class="mock-body flex-center">
-                    <div class="iot-gauge">
-                      <div class="gauge-circle">
-                        <span class="g-num">78%</span>
-                        <span class="g-lbl">Optimal Hydration</span>
-                      </div>
-                      <span class="g-stream">GSR Stream Active &bull; 100ms</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View ThirstCheck Pro on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              Embedded biotelemetry device coupling ESP32/ESP8266 microcontrollers with Galvanic Skin Response (GSR) sensors, streaming physiological metrics directly to Google Firebase Realtime Database for responsive web monitoring.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge">ESP32 / ESP8266</span>
-              <span class="meta-badge">GSR Sensor</span>
-              <span class="meta-badge">Firebase Realtime DB</span>
-              <span class="meta-badge">IoT Hardware</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('thirstcheck')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="ThirstCheck Pro GitHub">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 08 PIZZA HUT SALES ANALYTICS -->
-          <article class="project-card" data-category="analytics" data-id="pizzahut">
-            <div class="project-header">
-              <span class="project-num">08</span>
-              <div class="project-title-group">
-                <h3 class="project-name">PIZZA HUT SALES ANALYTICS</h3>
-                <span class="project-subtitle">Relational SQL Modeling &amp; Revenue Insights</span>
-              </div>
-            </div>
-
-            <div class="project-accent-dash"></div>
-
-            <div class="project-preview-frame">
-              <div class="mockup-device laptop-frame">
-                <div class="device-screen dark-ui">
-                  <div class="mock-header">
-                    <span class="mock-pill blue">SQL ANALYTICS ENGINE</span>
-                    <span class="mock-tag">MySQL Workbench</span>
-                  </div>
-                  <div class="mock-body">
-                    <div class="mock-sql-code">
-                      <span class="c-kw">WITH</span> DailySales <span class="c-kw">AS</span> (<br>
-                      &nbsp;&nbsp;<span class="c-kw">SELECT</span> category, <span class="c-fn">SUM</span>(price * qty) <span class="c-kw">AS</span> rev,<br>
-                      &nbsp;&nbsp;<span class="c-fn">RANK</span>() <span class="c-kw">OVER</span>(<span class="c-kw">ORDER BY</span> <span class="c-fn">SUM</span>(rev) <span class="c-kw">DESC</span>)<br>
-                      &nbsp;&nbsp;<span class="c-kw">FROM</span> pizza_orders <span class="c-kw">GROUP BY</span> category<br>
-                      )
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/STARBORN-10/pizza-sales---sql" target="_blank" rel="noopener noreferrer" class="project-hover-overlay" aria-label="View Pizza Hut Sales Analytics on GitHub">
-                <span class="overlay-cta">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                  View on GitHub &rarr;
-                </span>
-              </a>
-            </div>
-
-            <p class="project-description">
-              Complex SQL business performance evaluation structured into basic, intermediate, and advanced analytical queries using CTEs, window functions, and multi-table joins to pinpoint peak order hours and highest-margin categories.
-            </p>
-
-            <div class="project-meta-badges">
-              <span class="meta-badge">SQL</span>
-              <span class="meta-badge">MySQL</span>
-              <span class="meta-badge">CTEs &amp; Window Functions</span>
-              <span class="meta-badge">Business Intelligence</span>
-            </div>
-
-            <div class="project-footer">
-              <button class="project-btn-details" onclick="openProjectModal('pizzahut')">Deep Dive Details</button>
-              <a href="https://github.com/STARBORN-10/pizza-sales---sql" target="_blank" rel="noopener noreferrer" class="project-btn-icon" aria-label="Pizza Hut Sales Analytics GitHub Repo">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </article>
-
+      <div class="marquee" aria-label="Technologies I work with">
+        <div class="marquee-track">
+          <div class="marquee-set"><span>Python</span><span>FastAPI</span><span>React</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Pandas</span><span>Scikit-learn</span><span>TensorFlow</span><span>OpenCV</span><span>EasyOCR</span><span>LLaMA 3</span><span>Ollama</span><span>Gemini</span><span>Groq</span><span>RAG</span><span>n8n</span><span>Make.com</span><span>Firebase</span><span>ESP32</span><span>Git</span></div><div class="marquee-set" aria-hidden="true"><span>Python</span><span>FastAPI</span><span>React</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Pandas</span><span>Scikit-learn</span><span>TensorFlow</span><span>OpenCV</span><span>EasyOCR</span><span>LLaMA 3</span><span>Ollama</span><span>Gemini</span><span>Groq</span><span>RAG</span><span>n8n</span><span>Make.com</span><span>Firebase</span><span>ESP32</span><span>Git</span></div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION DIVIDER -->
-    <hr class="section-divider">
-
-    <!-- ==================== SKILLS & TOOLKIT VS IMPACT & EXPERIENCE ==================== -->
-    <section class="skills-impact-section" id="skills-impact">
-      <div class="skills-impact-grid">
-
-        <!-- Left Column: Skills & Toolkit (Exact reference progress bar layout with Blue Accents) -->
-        <div class="skills-col">
-          <h2 class="section-subheading">SKILLS &amp; TOOLKIT</h2>
-          
-          <div class="skill-bars-list">
-
-            <!-- Item 1 -->
-            <div class="skill-row" data-skill-level="95">
-              <div class="skill-row-left">
-                <span class="skill-icon-bullet">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
-                </span>
-                <span class="skill-title">PYTHON &amp; MACHINE LEARNING</span>
-              </div>
-              <div class="skill-row-right">
-                <div class="skill-track">
-                  <div class="skill-fill" style="--target-width: 95%;"></div>
-                </div>
-                <span class="skill-percentage">95%</span>
-              </div>
-            </div>
-
-            <!-- Item 2 -->
-            <div class="skill-row" data-skill-level="92">
-              <div class="skill-row-left">
-                <span class="skill-icon-bullet">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                </span>
-                <span class="skill-title">GENERATIVE AI &amp; LLMS (RAG, OLLAMA, GROQ)</span>
-              </div>
-              <div class="skill-row-right">
-                <div class="skill-track">
-                  <div class="skill-fill" style="--target-width: 92%;"></div>
-                </div>
-                <span class="skill-percentage">92%</span>
-              </div>
-            </div>
-
-            <!-- Item 3 -->
-            <div class="skill-row" data-skill-level="94">
-              <div class="skill-row-left">
-                <span class="skill-icon-bullet">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
-                </span>
-                <span class="skill-title">DATA ANALYTICS, EDA &amp; POWER BI</span>
-              </div>
-              <div class="skill-row-right">
-                <div class="skill-track">
-                  <div class="skill-fill" style="--target-width: 94%;"></div>
-                </div>
-                <span class="skill-percentage">94%</span>
-              </div>
-            </div>
-
-            <!-- Item 4 -->
-            <div class="skill-row" data-skill-level="90">
-              <div class="skill-row-left">
-                <span class="skill-icon-bullet">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
-                </span>
-                <span class="skill-title">SQL, RELATIONAL DATABASES &amp; ETL</span>
-              </div>
-              <div class="skill-row-right">
-                <div class="skill-track">
-                  <div class="skill-fill" style="--target-width: 90%;"></div>
-                </div>
-                <span class="skill-percentage">90%</span>
-              </div>
-            </div>
-
-            <!-- Item 5 -->
-            <div class="skill-row" data-skill-level="91">
-              <div class="skill-row-left">
-                <span class="skill-icon-bullet">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-                </span>
-                <span class="skill-title">AI AUTOMATION &amp; WORKFLOWS (N8N, MAKE, APIS)</span>
-              </div>
-              <div class="skill-row-right">
-                <div class="skill-track">
-                  <div class="skill-fill" style="--target-width: 91%;"></div>
-                </div>
-                <span class="skill-percentage">91%</span>
-              </div>
-            </div>
-
-            <!-- Item 6 -->
-            <div class="skill-row" data-skill-level="86">
-              <div class="skill-row-left">
-                <span class="skill-icon-bullet">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                </span>
-                <span class="skill-title">BACKEND &amp; WEB APIS (FASTAPI, REACT)</span>
-              </div>
-              <div class="skill-row-right">
-                <div class="skill-track">
-                  <div class="skill-fill" style="--target-width: 86%;"></div>
-                </div>
-                <span class="skill-percentage">86%</span>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Comprehensive Skills Chips Breakdown -->
-          <div class="skills-deep-chips">
-            <h4 class="chips-category-title">Core Ecosystem &amp; Technologies</h4>
-            <div class="chips-flex">
-              <span class="chip-item">Python</span>
-              <span class="chip-item">SQL (MySQL / Postgres)</span>
-              <span class="chip-item">LLaMA 3</span>
-              <span class="chip-item">Ollama</span>
-              <span class="chip-item">Groq API</span>
-              <span class="chip-item">RAG &amp; Embeddings</span>
-              <span class="chip-item">n8n</span>
-              <span class="chip-item">Make.com</span>
-              <span class="chip-item">AI Workflow Automation</span>
-              <span class="chip-item">FastAPI</span>
-              <span class="chip-item">React</span>
-              <span class="chip-item">Power BI</span>
-              <span class="chip-item">Tableau</span>
-              <span class="chip-item">Pandas &amp; NumPy</span>
-              <span class="chip-item">Scikit-learn</span>
-              <span class="chip-item">TensorFlow</span>
-              <span class="chip-item">OpenCV &amp; EasyOCR</span>
-              <span class="chip-item">Firebase</span>
-              <span class="chip-item">Git &amp; GitHub</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column: Impact & Experience (Exact reference stats + quote layout) -->
-        <div class="impact-col">
-          <h2 class="section-subheading">IMPACT &amp; EXPERIENCE</h2>
-
-          <div class="impact-stats-row">
-            <!-- Stat 1 -->
-            <div class="stat-block">
-              <span class="stat-number" data-count="8.4" data-decimals="1">8.4</span>
-              <span class="stat-label">CGPA (CS &amp; ML)</span>
-            </div>
-
-            <!-- Stat 2 -->
-            <div class="stat-block">
-              <span class="stat-number" data-count="100" data-suffix="K+">100K+</span>
-              <span class="stat-label">RECORDS ANALYZED</span>
-            </div>
-
-            <!-- Stat 3 -->
-            <div class="stat-block">
-              <span class="stat-number" data-count="17" data-suffix="+">17+</span>
-              <span class="stat-label">NATIONAL PODIUM AWARDS</span>
-            </div>
-          </div>
-
-          <!-- Signature Editorial Quote Box with Blue Quote Mark -->
-          <div class="editorial-quote-card">
-            <div class="quote-mark-icon">&ldquo;</div>
-            <div class="quote-content">
-              <p class="quote-text">
-                Engineering intelligent AI is not merely about tuning model parameters — it is about designing resilient automated pipelines that transform chaotic raw data into dependable decisions.
-              </p>
-              <div class="quote-author-line">
-                <span class="author-name">SOHAM WADEKAR</span>
-                <span class="author-role">&bull; BUILDER'S CREED</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Research Spotlight Card -->
-          <div class="research-spotlight-card">
-            <div class="r-badge-tag">INTERNATIONAL RESEARCH SPOTLIGHT</div>
-            <h4 class="r-card-title">2nd Prize Award — ICAHTE 2026</h4>
-            <p class="r-card-desc">
-              Awarded at the International Conference on Advances in Healthcare Technologies &amp; Engineering for authoring the architectural study and algorithmic implementation of <strong>MediSense</strong> — an automated clinical OCR and LLM report synthesis system.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION DIVIDER -->
-    <hr class="section-divider">
-
-    <!-- ==================== WORK EXPERIENCE & EDUCATION ==================== -->
-    <section class="experience-section" id="experience">
-      <div class="experience-header-row">
-        <div>
-          <h2 class="section-title">WORK EXPERIENCE &amp;<br>ACADEMIC RECORD</h2>
-          <p class="section-desc">Practical industry internships, research contributions, and formal computer science education.</p>
-        </div>
-      </div>
-
-      <div class="timeline-container">
-
-        <!-- Timeline Item 1: Renu Sharma Foundation -->
-        <div class="timeline-item">
-          <div class="timeline-meta">
-            <span class="t-date">AUG 2026 &mdash; PRESENT</span>
-            <span class="t-loc">Jaipur, India</span>
-          </div>
-          <div class="timeline-bullet"></div>
-          <div class="timeline-content">
-            <div class="t-role-header">
-              <h3 class="t-role">Data Analyst Intern</h3>
-              <span class="t-company">Renu Sharma Foundation</span>
-            </div>
-            <ul class="t-bullets">
-              <li><strong>100,000+ Transaction Analytics:</strong> Executed an end-to-end retail analytics data pipeline across 8 product categories using SQL, Python (Pandas/NumPy), and Excel/Power BI, surfacing <strong>$39.3M+ in revenue</strong> and a <strong>19.34% average margin</strong>.</li>
-              <li><strong>Relational SQL Querying:</strong> Authored advanced SQL scripts incorporating CTEs, multi-table joins, aggregations, and window functions to extract top customer segments, geographic sales patterns, and order size trends.</li>
-              <li><strong>Data Quality Reconciliation:</strong> Preprocessed, cleaned, and validated dirty e-commerce datasets — resolving null values, duplicates, and type mismatches with documented before-and-after audit notebooks.</li>
-              <li><strong>Interactive KPI Dashboards:</strong> Designed Excel and BI dashboards tracking category volume, regional margin contributions, and representative metrics for executive reviews.</li>
-              <li><strong>Telecom Churn Modeling:</strong> Performed correlation and outlier exploratory analysis on customer retention data, pinpointing top behavioral churn triggers.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Timeline Item 2: EduSkills AICTE -->
-        <div class="timeline-item">
-          <div class="timeline-meta">
-            <span class="t-date">2025 &mdash; 2026</span>
-            <span class="t-loc">Remote &bull; AICTE Portal</span>
-          </div>
-          <div class="timeline-bullet"></div>
-          <div class="timeline-content">
-            <div class="t-role-header">
-              <h3 class="t-role">AI / ML &amp; Data Engineering Virtual Intern</h3>
-              <span class="t-company">EduSkills (AICTE) / National Internship Portal</span>
-            </div>
-            <ul class="t-bullets">
-              <li><strong>Deep Learning &amp; Computer Vision:</strong> Trained and optimized Convolutional Neural Networks (CNNs) using TensorFlow for image classification and feature extraction tasks.</li>
-              <li><strong>Predictive ML Modeling:</strong> Built and benchmarked classification, regression, and clustering algorithms in Scikit-learn; engineered domain features and tuned hyperparameters using cross-validation.</li>
-              <li><strong>Data Engineering &amp; ETL:</strong> Constructed robust data transformation pipelines and automated query workflows against MySQL databases for analytics readiness.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Timeline Item 3: University Education -->
-        <div class="timeline-item">
-          <div class="timeline-meta">
-            <span class="t-date">JUL 2023 &mdash; 2027</span>
-            <span class="t-loc">Jaipur, Rajasthan</span>
-          </div>
-          <div class="timeline-bullet"></div>
-          <div class="timeline-content">
-            <div class="t-role-header">
-              <h3 class="t-role">B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
-              <span class="t-company">University of Engineering and Management (UEM), Jaipur</span>
-            </div>
-            <p class="t-summary">
-              <strong>Minor:</strong> Data Science &bull; <strong>CGPA: 8.4 / 10.0</strong><br>
-              <strong>Relevant Coursework:</strong> Machine Learning, Deep Learning, Generative AI, AI Automation, Data Structures &amp; Algorithms, Object-Oriented Programming (C++/Python), DBMS &amp; SQL, Probability &amp; Statistics, Operating Systems.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION DIVIDER -->
-    <hr class="section-divider">
-
-    <!-- ==================== HONORS & ALL 17 NATIONAL ACHIEVEMENTS ==================== -->
-    <section class="awards-section" id="awards">
-      <div class="awards-header-row">
-        <div>
-          <h2 class="section-title">17X PODIUM HONORS &amp;<br>ROBOTICS CHAMPIONSHIPS</h2>
-          <p class="section-desc">Complete, verified track record across premier IITs, NITs, IEEE conferences, and international robotics championships.</p>
-        </div>
-        <div class="award-filter-tabs" id="awardFilterTabs">
-          <button class="award-tab-btn active" data-award-filter="all">All 17</button>
-          <button class="award-tab-btn" data-award-filter="2026">2026</button>
-          <button class="award-tab-btn" data-award-filter="2025">2025</button>
-          <button class="award-tab-btn" data-award-filter="2024">2024</button>
-          <button class="award-tab-btn" data-award-filter="2023">2023</button>
-        </div>
-      </div>
-
-      <div class="awards-grid-full" id="awardsGridFull">
-
-        <!-- 17 -->
-        <div class="award-card-detailed" data-year="2026">
-          <div class="ac-num">17</div>
-          <div class="ac-badge">🥈 2nd Prize</div>
-          <div class="ac-info">
-            <h4 class="ac-title">ICAHTE — UEM Jaipur</h4>
-            <span class="ac-sub">Healthcare Technologies &amp; Engineering Conference</span>
-          </div>
-          <div class="ac-year">2026</div>
-        </div>
-
-        <!-- 16 -->
-        <div class="award-card-detailed" data-year="2026">
-          <div class="ac-num">16</div>
-          <div class="ac-badge">🏆 Representation</div>
-          <div class="ac-info">
-            <h4 class="ac-title">Techfest — IIT Bombay, RoboWars</h4>
-            <span class="ac-sub">Represented Team Nemesis Robotics &times; Team Xenon</span>
-          </div>
-          <div class="ac-year">2026</div>
-        </div>
-
-        <!-- 15 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">15</div>
-          <div class="ac-badge">🥉 3rd Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">BLM Muljal University — Robowar</h4>
-            <span class="ac-sub">Combat Robotics Championship</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 14 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">14</div>
-          <div class="ac-badge">🥈 2nd Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">BLM Muljal University — Robowar</h4>
-            <span class="ac-sub">Combat Robotics Championship</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 13 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">13</div>
-          <div class="ac-badge">🥇 1st Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">UEM Tech Utopia — Death Race</h4>
-            <span class="ac-sub">High-Speed Obstacle &amp; Autonomous Telemetry</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 12 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">12</div>
-          <div class="ac-badge">🥈 15 kg Runner-Up</div>
-          <div class="ac-info">
-            <h4 class="ac-title">JU Rhythm — Robowar</h4>
-            <span class="ac-sub">Heavyweight Combat Robotics Division</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 11 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">11</div>
-          <div class="ac-badge">🥇 15 kg Winner</div>
-          <div class="ac-info">
-            <h4 class="ac-title">JU Rhythm — Robowar</h4>
-            <span class="ac-sub">Heavyweight Combat Arena Champion</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 10 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">10</div>
-          <div class="ac-badge">🥇 8 kg Winner</div>
-          <div class="ac-info">
-            <h4 class="ac-title">JU Rhythm — Robowar</h4>
-            <span class="ac-sub">Middleweight Combat Robotics Champion</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 9 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">09</div>
-          <div class="ac-badge">🥇 3 lb Winner</div>
-          <div class="ac-info">
-            <h4 class="ac-title">JU Rhythm — Robowar</h4>
-            <span class="ac-sub">Lightweight Feather Combat Champion</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 8 -->
-        <div class="award-card-detailed" data-year="2025">
-          <div class="ac-num">08</div>
-          <div class="ac-badge">🥇 1st Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">ADVItya — IIT Ropar, Robowar</h4>
-            <span class="ac-sub">National Combat Engineering Champion</span>
-          </div>
-          <div class="ac-year">2025</div>
-        </div>
-
-        <!-- 7 -->
-        <div class="award-card-detailed" data-year="2024">
-          <div class="ac-num">07</div>
-          <div class="ac-badge">🥈 1st Runner-Up / 2nd Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">Technoxian World Robotics Championship — RC Car Race</h4>
-            <span class="ac-sub">International World Championship Finalist</span>
-          </div>
-          <div class="ac-year">2024</div>
-        </div>
-
-        <!-- 6 -->
-        <div class="award-card-detailed" data-year="2024">
-          <div class="ac-num">06</div>
-          <div class="ac-badge">🥈 2nd &amp; 🥉 3rd Positions</div>
-          <div class="ac-info">
-            <h4 class="ac-title">TechSpark — IIT Delhi, Robo Sumo</h4>
-            <span class="ac-sub">Autonomous &amp; High-Torque Sumo Robotics</span>
-          </div>
-          <div class="ac-year">2024</div>
-        </div>
-
-        <!-- 5 -->
-        <div class="award-card-detailed" data-year="2024">
-          <div class="ac-num">05</div>
-          <div class="ac-badge">🥈 2nd Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">Makerfest — JECRC University Jaipur</h4>
-            <span class="ac-sub">Innovation Challenge &amp; Rapid Prototyping</span>
-          </div>
-          <div class="ac-year">2024</div>
-        </div>
-
-        <!-- 4 -->
-        <div class="award-card-detailed" data-year="2024">
-          <div class="ac-num">04</div>
-          <div class="ac-badge">🏅 4th Position</div>
-          <div class="ac-info">
-            <h4 class="ac-title">COEP MindSpark — Take-Off</h4>
-            <span class="ac-sub">College of Engineering Pune Technical Festival</span>
-          </div>
-          <div class="ac-year">2024</div>
-        </div>
-
-        <!-- 3 -->
-        <div class="award-card-detailed" data-year="2024">
-          <div class="ac-num">03</div>
-          <div class="ac-badge">🥉 2nd Runner-Up / 3rd Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">AVISHKAR — NIT Karnataka (Surathkal)</h4>
-            <span class="ac-sub">IoT &amp; Technical Innovation Challenge</span>
-          </div>
-          <div class="ac-year">2024</div>
-        </div>
-
-        <!-- 2 -->
-        <div class="award-card-detailed" data-year="2024">
-          <div class="ac-num">02</div>
-          <div class="ac-badge">🥉 3rd Place</div>
-          <div class="ac-info">
-            <h4 class="ac-title">InnoSpark — Chandigarh University &times; IEEE</h4>
-            <span class="ac-sub">IEEE Student Technical Innovation Forum</span>
-          </div>
-          <div class="ac-year">2024</div>
-        </div>
-
-        <!-- 1 -->
-        <div class="award-card-detailed" data-year="2023">
-          <div class="ac-num">01</div>
-          <div class="ac-badge">🥇 1st Place — Best Innovation Stall</div>
-          <div class="ac-info">
-            <h4 class="ac-title">Innovative Bharat IIC Regional Meet — Amity University Rajasthan</h4>
-            <span class="ac-sub">Ministry of Education Innovation Cell (IIC)</span>
-          </div>
-          <div class="ac-year">2023</div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION DIVIDER -->
-    <hr class="section-divider">
-
-    <!-- ==================== CERTIFICATIONS SHOWCASE ==================== -->
-    <section class="certifications-section" id="certifications">
-      <div class="cert-header">
-        <h2 class="section-title">VERIFIED CERTIFICATIONS</h2>
-        <p class="section-desc">Industry credentials from NPTEL IIT Madras, IBM, Google Cloud, and LinkedIn Learning.</p>
-      </div>
-
-      <div class="cert-grid">
-        <div class="cert-item">
-          <span class="cert-org">NPTEL &bull; IIT MADRAS</span>
-          <h4 class="cert-name">Python for Data Science</h4>
-          <span class="cert-status">Verified Certificate</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">IBM &bull; COURSERA</span>
-          <h4 class="cert-name">Intro to Deep Learning &amp; Neural Networks with Keras</h4>
-          <span class="cert-status">Verified Certificate</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">IBM &bull; COURSERA</span>
-          <h4 class="cert-name">Database and SQL for Data Science with Python</h4>
-          <span class="cert-status">Verified Certificate</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">IBM &bull; COURSERA</span>
-          <h4 class="cert-name">Exploratory Data Analysis for Machine Learning</h4>
-          <span class="cert-status">Verified Certificate</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">GOOGLE CLOUD</span>
-          <h4 class="cert-name">Introduction to Data Analytics on Google Cloud</h4>
-          <span class="cert-status">Verified Credential</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">GOOGLE CLOUD</span>
-          <h4 class="cert-name">Introduction to AI &amp; Machine Learning on Google Cloud</h4>
-          <span class="cert-status">Verified Credential</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">LINKEDIN LEARNING</span>
-          <h4 class="cert-name">Machine Learning with Python: Foundations</h4>
-          <span class="cert-status">Verified Certificate</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-org">AICTE &bull; EDUSKILLS</span>
-          <h4 class="cert-name">Virtual Internship: AI &amp; Machine Learning</h4>
-          <span class="cert-status">Government Verified</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION DIVIDER -->
-    <hr class="section-divider">
-
-    <!-- ==================== LET'S CONNECT (Updated with Blue Accents) ==================== -->
-    <section class="connect-section" id="connect">
-      <div class="connect-grid">
-
-        <!-- Column 1: Heading & Availability -->
-        <div class="connect-heading-col">
-          <h2 class="section-title">LET'S<br>CONNECT</h2>
-          <p class="connect-availability">
-            I'm currently available for full-time roles, data analytics internships, AI automation engineering opportunities, and freelance consulting.
+    <!-- ========================= FLAGSHIP: AUTOPILOT ========================= -->
+    <section class="section autopilot" id="autopilot">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="num">01</span> Flagship project · 2:40 demo</p>
+          <h2 class="section-title">Job Application <span class="grad">Autopilot</span></h2>
+          <p class="section-lede">
+            I lived the placement-season grind, built the tool I wished I had, watched it break, then rebuilt it properly in Python with a teammate. Watch the whole story, or jump to the part you care about.
           </p>
-          <a href="https://drive.google.com/file/d/1HkItkV9fam0VU-RiAfXGUH90CFWFBnGW/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-download-resume-alt">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-            <span>View Resume (PDF)</span>
+          <div class="meta-row">
+            <span><b>Role</b> Builder — v1 solo, v2 with a teammate</span>
+            <span><b>Stack</b> Python · FastAPI · React · SQLite · Gemini</span>
+            <span><b>Status</b> Runs locally · 1000+ automated tests</span>
+          </div>
+        </header>
+
+        <div class="demo-layout">
+          <div class="player-slot"><div class="player" id="player">
+            <div class="hud" aria-hidden="true"><span><i></i>Demo reel</span><span>Job Application Autopilot &middot; v2</span></div>
+            <video id="demoVideo" preload="none" playsinline poster="assets/demo-poster.webp" aria-label="Job Application Autopilot demo video, 2 minutes 40 seconds">
+              <source src="assets/job-autopilot-demo.mp4" type="video/mp4">
+              Your browser can't play this video. <a href="assets/job-autopilot-demo.mp4">Download it instead.</a>
+            </video>
+            <button class="player-cta" id="playerCta" type="button" aria-label="Play the demo video">
+              <span class="play-disc"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="play-text"><strong>Play the demo</strong><small>2:40 &middot; narrated, with captions</small></span>
+            </button>
+            <div class="mini-ctl"><button type="button" id="miniExpand" aria-label="Back to the demo section">&uarr; Expand</button><button type="button" id="miniClose" aria-label="Close mini player">&times; Close</button></div>
+            <div class="player-bar" id="playerBar">
+              <button class="pb-btn" id="pbPlay" type="button" aria-label="Play"><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+              <span class="pb-time" id="pbTime">0:00 / 2:40</span>
+              <div class="pb-scrub">
+                <div class="pb-ticks" id="pbTicks" aria-hidden="true"></div>
+                <input type="range" id="pbRange" min="0" max="1000" value="0" step="1" aria-label="Seek video">
+                <span class="pb-fill" id="pbFill" aria-hidden="true"></span>
+              </div>
+              <button class="pb-btn" id="pbMute" type="button" aria-label="Mute"><svg class="i-vol" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><svg class="i-muted" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg></button>
+              <button class="pb-btn" id="pbFull" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button>
+            </div>
+          </div>
+          </div>
+
+          <aside class="chapters-wrap" aria-label="Video chapters">
+            <h3 class="chapters-title"><span>Chapters</span><span>Edit list &middot; 9</span></h3>
+            <ol class="chapters" id="chapters">
+              <li><button type="button" data-t="0" class="chapter"><img src="assets/chapters/ch1.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">0:00</span><span class="ch-text"><strong>The problem</strong><small>Placement season and the daily grind</small></span></button></li>
+              <li><button type="button" data-t="16" class="chapter"><img src="assets/chapters/ch2.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">0:16</span><span class="ch-text"><strong>Version 1: Make.com</strong><small>A prototype that fetched, scored and wrote</small></span></button></li>
+              <li><button type="button" data-t="36" class="chapter"><img src="assets/chapters/ch3.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">0:36</span><span class="ch-text"><strong>Then I looked closer</strong><small>Runaway credits, failures, inflated scores</small></span></button></li>
+              <li><button type="button" data-t="52" class="chapter"><img src="assets/chapters/ch4.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">0:52</span><span class="ch-text"><strong>Version 2: own backend</strong><small>Python + FastAPI, built with a teammate</small></span></button></li>
+              <li><button type="button" data-t="72" class="chapter"><img src="assets/chapters/ch5.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">1:12</span><span class="ch-text"><strong>Live job search</strong><small>302 listings fetched, 196 unique, ~2 minutes</small></span></button></li>
+              <li><button type="button" data-t="88" class="chapter"><img src="assets/chapters/ch6.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">1:28</span><span class="ch-text"><strong>Explainable scoring</strong><small>Every point has a reason</small></span></button></li>
+              <li><button type="button" data-t="100" class="chapter"><img src="assets/chapters/ch7.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">1:40</span><span class="ch-text"><strong>Letters, résumé &amp; approval</strong><small>Nothing is applied without my yes</small></span></button></li>
+              <li><button type="button" data-t="124" class="chapter"><img src="assets/chapters/ch8.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">2:04</span><span class="ch-text"><strong>Tracker &amp; analytics</strong><small>From To&nbsp;Apply to Offer</small></span></button></li>
+              <li><button type="button" data-t="136" class="chapter"><img src="assets/chapters/ch9.webp" alt="" loading="lazy" width="640" height="360"><span class="ch-time">2:16</span><span class="ch-text"><strong>What it shows</strong><small>The skills behind the build</small></span></button></li>
+            </ol>
+          </aside>
+        </div>
+
+        <!-- v1 -> v2 -->
+        <div class="versus reveal">
+          <h3 class="versus-title">It worked. Then I <em>looked closer</em>.</h3>
+          <div class="vs">
+            <div class="vs-head"><span></span><span class="then-h"><b>v1</b> Built by me &middot; Make.com</span><span class="now-h"><b>v2</b> Rebuilt as a team &middot; Python + FastAPI</span></div>
+            <div class="vs-row"><span class="vs-k">Engine</span><p class="then">A Make.com scenario: job portals &rarr; Gemini scores each job and writes a cover letter &rarr; Google Sheets, plus Telegram alerts.</p><p class="now">Own Python orchestration, so a real search runs in about two minutes.</p></div>
+            <div class="vs-row"><span class="vs-k">Cost</span><p class="then">One run burned <b>36 operations</b> and <b>171 credits</b>. Runs started failing, and the scenario was switched off.</p><p class="now"><b>Zero</b> workflow credits.</p></div>
+            <div class="vs-row"><span class="vs-k">Scoring</span><p class="then">The AI scored almost every job around 8.5&ndash;9. A score that can't separate good from great is noise.</p><p class="now">Six sources in parallel, hard filters <i>before</i> any AI is used, and a score computed in code with visible weights.</p></div>
+            <div class="vs-row"><span class="vs-k">Trust</span><p class="then">Gemini scored each job and wrote the cover letter.</p><p class="now">AI reads facts only: cover letters from my real r&eacute;sum&eacute;, r&eacute;sum&eacute; tweaks without inventing a single skill.</p></div>
+            <div class="vs-row"><span class="vs-k">Craft</span><p class="then">A solo prototype, with a tracking dashboard on FastAPI + SQLite and a React frontend.</p><p class="now">Built with a teammate through GitHub pull requests, with <b>1000+</b> automated tests behind it.</p></div>
+          </div>
+        </div>
+
+        <!-- pipeline -->
+        <div class="pipeline-head">
+          <h3>How one job <em>moves through</em> it</h3>
+          <p>Numbers are from the live run shown in the demo.</p>
+        </div>
+        <ol class="flow" id="pipeline">
+          <li class="st">
+            <div class="st-copy"><span class="st-n" aria-hidden="true">01</span><h4>Fetch</h4><p>Six sources run in parallel, so one search covers the portals I would otherwise check by hand.</p></div>
+            <span class="st-node" aria-hidden="true"></span>
+            <div class="st-viz v-src" aria-hidden="true">
+              <span style="--i:0"><i></i>JSearch</span><span style="--i:1"><i></i>Adzuna</span><span style="--i:2"><i></i>Jooble</span>
+              <span style="--i:3"><i></i>Career boards</span><span style="--i:4"><i></i>Amazon Jobs India</span><span style="--i:5"><i></i>Internshala</span>
+              <b class="v-total">302 <small>listings fetched</small></b>
+            </div>
+          </li>
+          <li class="st">
+            <div class="st-copy"><span class="st-n" aria-hidden="true">02</span><h4>Merge</h4><p>Duplicates collapse into one listing, so the same job from three portals shows up once.</p></div>
+            <span class="st-node" aria-hidden="true"></span>
+            <div class="st-viz v-merge" aria-hidden="true">
+              <div class="bar-row"><span>Fetched</span><div class="track"><i style="--w:100%"></i></div><b>302</b></div>
+              <div class="bar-row"><span>Unique</span><div class="track"><i class="hot" style="--w:64.9%"></i></div><b>196</b></div>
+              <p class="v-note">106 duplicates removed</p>
+            </div>
+          </li>
+          <li class="st">
+            <div class="st-copy"><span class="st-n" aria-hidden="true">03</span><h4>Filter &amp; score</h4><p>Hard filters run before any AI. The score is computed in code, with visible weights, so every number can be explained.</p></div>
+            <span class="st-node" aria-hidden="true"></span>
+            <div class="st-viz v-score" aria-hidden="true">
+              <div class="bar-row"><span>Skills</span><div class="track"><i style="--w:100%"></i></div><b>40%</b></div>
+              <div class="bar-row"><span>Role fit</span><div class="track"><i style="--w:50%"></i></div><b>20%</b></div>
+              <div class="bar-row"><span>Experience</span><div class="track"><i style="--w:37.5%"></i></div><b>15%</b></div>
+              <div class="bar-row"><span>Location</span><div class="track"><i style="--w:37.5%"></i></div><b>15%</b></div>
+              <div class="bar-row"><span>Freshness</span><div class="track"><i style="--w:25%"></i></div><b>10%</b></div>
+            </div>
+          </li>
+          <li class="st">
+            <div class="st-copy"><span class="st-n" aria-hidden="true">04</span><h4>Tailor</h4><p>A cover letter written only from facts in my résumé. Below a score of 9, the résumé is reworded too, without inventing anything.</p></div>
+            <span class="st-node" aria-hidden="true"></span>
+            <div class="st-viz v-tailor" aria-hidden="true">
+              <p class="v-cap">Cover letter</p>
+              <div class="ln"><i style="--w:92%"></i></div>
+              <div class="ln ok"><i style="--w:78%"></i><em>✓ from my résumé</em></div>
+              <div class="ln"><i style="--w:86%"></i></div>
+              <div class="ln bad"><i style="--w:64%"></i><em>✕ invented skill</em></div>
+              <div class="ln ok"><i style="--w:70%"></i><em>✓ from my résumé</em></div>
+            </div>
+          </li>
+          <li class="st">
+            <div class="st-copy"><span class="st-n" aria-hidden="true">05</span><h4>You decide</h4><p>Approve or skip from the dashboard or a Telegram bot. Dry-run first, and every decision lands in the tracker and tunes the weights.</p></div>
+            <span class="st-node" aria-hidden="true"></span>
+            <div class="st-viz v-decide" aria-hidden="true">
+              <div class="job"><div><strong>Full Stack Engineer</strong><small>StartupX · Remote</small></div><b>8.5<small>/10</small></b></div>
+              <div class="acts"><span class="go">Approve</span><span>Skip</span><em>Telegram</em></div>
+              <p class="v-note">Decision logged → weights adjust</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="autopilot-actions">
+          <button class="btn btn-primary" type="button" onclick="openProjectModal('autopilot')">Read the case study</button>
+          <a class="btn btn-ghost" href="https://github.com/STARBORN-10/Job-Application-Autopilot" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            Source on GitHub
           </a>
         </div>
-
-        <!-- Column 2: Direct Contact Channels -->
-        <div class="connect-channels-col">
-
-          <!-- Email -->
-          <div class="connect-channel-item" onclick="copyContact('shwadekar10@gmail.com', 'Email address copied!')">
-            <div class="channel-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            </div>
-            <div class="channel-details">
-              <span class="channel-label">EMAIL</span>
-              <a href="mailto:shwadekar10@gmail.com" class="channel-value" onclick="event.stopPropagation()">shwadekar10@gmail.com</a>
-            </div>
-            <button class="copy-btn" title="Copy email">Copy</button>
-          </div>
-
-          <!-- Phone -->
-          <div class="connect-channel-item" onclick="copyContact('+91 8766768668', 'Phone number copied!')">
-            <div class="channel-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            </div>
-            <div class="channel-details">
-              <span class="channel-label">PHONE</span>
-              <a href="tel:+918766768668" class="channel-value" onclick="event.stopPropagation()">+91 8766768668</a>
-            </div>
-            <button class="copy-btn" title="Copy phone">Copy</button>
-          </div>
-
-          <!-- LinkedIn -->
-          <div class="connect-channel-item">
-            <div class="channel-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-            </div>
-            <div class="channel-details">
-              <span class="channel-label">LINKEDIN</span>
-              <a href="https://www.linkedin.com/in/soham-wadekar-76bb3a286" target="_blank" rel="noopener noreferrer" class="channel-value">linkedin.com/in/soham-wadekar</a>
-            </div>
-            <span class="ext-link-arrow">&nearr;</span>
-          </div>
-
-          <!-- GitHub -->
-          <div class="connect-channel-item">
-            <div class="channel-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-            </div>
-            <div class="channel-details">
-              <span class="channel-label">GITHUB</span>
-              <a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer" class="channel-value">github.com/STARBORN-10</a>
-            </div>
-            <span class="ext-link-arrow">&nearr;</span>
-          </div>
-
-          <!-- Location -->
-          <div class="connect-channel-item static">
-            <div class="channel-icon">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            </div>
-            <div class="channel-details">
-              <span class="channel-label">LOCATION</span>
-              <span class="channel-value">Jaipur, Rajasthan, India (Open to Relocate)</span>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Column 3: The Reference Call-To-Action Box -->
-        <!-- "LET'S BUILD SOMETHING GREAT TOGETHER ->" -->
-        <div class="connect-action-col">
-          <div class="cta-box" onclick="openContactModal()">
-            <div class="cta-content">
-              <span class="cta-kicker">COLLABORATE</span>
-              <h3 class="cta-title">LET'S BUILD<br>SOMETHING<br>GREAT TOGETHER</h3>
-            </div>
-            <div class="cta-arrow-circle">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="editorial-footer">
-      <div class="footer-inner">
-        <span class="footer-copy">&copy; 2026 Soham Wadekar. Crafted with purpose &amp; precision.</span>
-        <div class="footer-links">
-          <a href="#hero">Back to Top &uarr;</a>
-          <a href="mailto:shwadekar10@gmail.com">shwadekar10@gmail.com</a>
-          <a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/soham-wadekar-76bb3a286" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <!-- ========================= WORK ========================= -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section-head split">
+          <div>
+            <p class="kicker"><span class="num">02</span> Selected work</p>
+            <h2 class="section-title">More things I've <span class="grad">built</span></h2>
+            <p class="section-lede">LLM and OCR pipelines, automation, SQL analytics and IoT hardware. Hover a row to preview it, click for the case study.</p>
+          </div>
+          <div class="filters" id="projectFilters" role="group" aria-label="Filter projects by category">
+            <button class="filter active" data-filter="all" aria-pressed="true">All <span>7</span></button>
+            <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; Automation <span>3</span></button>
+            <button class="filter" data-filter="data" aria-pressed="false">Data &amp; SQL <span>3</span></button>
+            <button class="filter" data-filter="iot" aria-pressed="false">IoT <span>1</span></button>
+          </div>
+        </header>
+
+        <div class="work-list" id="workGrid">
+          <article class="work-card reveal" data-category="ai" data-id="medisense">
+            <div class="wr-main">
+              <span class="wr-num">02</span>
+              <h3 class="wc-title">MediSense</h3>
+              <span class="wr-cat">AI &amp; Automation</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">AI medical report analyzer &amp; clinical OCR</p><p class="wc-desc">Healthcare pipeline that extracts, cleans and structures clinical values from scanned lab reports with OCR, OpenCV and FastAPI, then turns medical jargon into patient-friendly summaries using a local LLaMA 3, so patient data never leaves the machine.</p><span class="work-badge">2nd Prize · ICAHTE-2026</span></div>
+              <div class="wr-side"><ul class="wc-stack"><li>React.js</li><li>FastAPI</li><li>EasyOCR</li><li>OpenCV</li><li>LLaMA 3 / Ollama</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('medisense')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/STARBORN-10/medical_report_analyzer" target="_blank" rel="noopener noreferrer" aria-label="MediSense on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+          <article class="work-card reveal" data-category="data" data-id="invoice">
+            <div class="wr-main">
+              <span class="wr-num">03</span>
+              <h3 class="wc-title">Invoice Intelligence</h3>
+              <span class="wr-cat">Data &amp; SQL</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">ETL pipeline &amp; anomaly detection</p><p class="wc-desc">SQL-backed ETL and Streamlit dashboard for automated invoice parsing, statistical anomaly detection on irregular billing, and a regression model that predicts freight cost.</p></div>
+              <div class="wr-side"><ul class="wc-stack"><li>Python</li><li>SQL / SQLite</li><li>Scikit-learn</li><li>Streamlit</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('invoice')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/STARBORN-10/-Invoice-Intelligence-System" target="_blank" rel="noopener noreferrer" aria-label="Invoice Intelligence on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+          <article class="work-card reveal" data-category="ai" data-id="techplusai">
+            <div class="wr-main">
+              <span class="wr-num">04</span>
+              <h3 class="wc-title">TechPlus AI</h3>
+              <span class="wr-cat">AI &amp; Automation</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">Autonomous news automation &amp; LLM digest</p><p class="wc-desc">Autonomous content pipeline on n8n and Make.com: watches RSS feeds, filters via webhooks, summarizes breakthroughs with Groq (LLaMA 3) and logs structured records to Google Sheets.</p></div>
+              <div class="wr-side"><ul class="wc-stack"><li>n8n</li><li>Make.com</li><li>Groq API</li><li>Google Sheets API</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('techplusai')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/STARBORN-10/TechPlusAI---Daily-Tech-News-Automation" target="_blank" rel="noopener noreferrer" aria-label="TechPlus AI on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+          <article class="work-card reveal" data-category="data" data-id="retail">
+            <div class="wr-main">
+              <span class="wr-num">05</span>
+              <h3 class="wc-title">Retail Pipeline &amp; KPI Dashboard</h3>
+              <span class="wr-cat">Data &amp; SQL</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">100,000+ transaction engine</p><p class="wc-desc">End-to-end SQL, Python and Excel pipeline over 100,000+ retail orders in 8 categories for Renu Sharma Foundation. Surfaced $39.3M in revenue and built executive KPI dashboards.</p></div>
+              <div class="wr-side"><ul class="wc-stack"><li>SQL (CTEs &amp; joins)</li><li>Pandas</li><li>Power BI / Excel</li><li>KPI analytics</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('retail')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/yogeshsince2023/UrbanNest-Lifestyle-Store" target="_blank" rel="noopener noreferrer" aria-label="Retail Pipeline &amp; KPI Dashboard on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+          <article class="work-card reveal" data-category="ai" data-id="loandefault">
+            <div class="wr-main">
+              <span class="wr-num">06</span>
+              <h3 class="wc-title">Loan Default Risk Predictor</h3>
+              <span class="wr-cat">AI &amp; Automation</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">Credit risk classification &amp; ML pipeline</p><p class="wc-desc">Predictive risk pipeline: exploratory analysis, class rebalancing, feature scaling and ensemble models (Random Forest, Gradient Boosting) to forecast credit delinquency.</p></div>
+              <div class="wr-side"><ul class="wc-stack"><li>Python</li><li>Scikit-learn</li><li>Pandas / NumPy</li><li>Classification</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('loandefault')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/STARBORN-10/Loan-Default-Risk-Predictor" target="_blank" rel="noopener noreferrer" aria-label="Loan Default Risk Predictor on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+          <article class="work-card reveal" data-category="iot" data-id="thirstcheck">
+            <div class="wr-main">
+              <span class="wr-num">07</span>
+              <h3 class="wc-title">ThirstCheck Pro</h3>
+              <span class="wr-cat">IoT &amp; Hardware</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">IoT real-time hydration telemetry</p><p class="wc-desc">Embedded biotelemetry device pairing ESP32/ESP8266 with Galvanic Skin Response sensors, streaming physiological readings to Firebase Realtime Database for live web monitoring.</p></div>
+              <div class="wr-side"><ul class="wc-stack"><li>ESP32 / ESP8266</li><li>GSR sensor</li><li>Firebase RTDB</li><li>C++</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('thirstcheck')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer" aria-label="ThirstCheck Pro on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+          <article class="work-card reveal" data-category="data" data-id="pizzahut">
+            <div class="wr-main">
+              <span class="wr-num">08</span>
+              <h3 class="wc-title">Pizza Hut Sales Analytics</h3>
+              <span class="wr-cat">Data &amp; SQL</span>
+              <span class="wr-go" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="wr-more"><div class="wr-inner"><div class="wr-body">
+              <div class="wr-text"><p class="wc-sub">Relational SQL modeling &amp; revenue insights</p><p class="wc-desc">Business performance analysis in basic, intermediate and advanced SQL tiers using CTEs, window functions and multi-table joins to pinpoint peak order hours and the highest-margin categories.</p></div>
+              <div class="wr-side"><ul class="wc-stack"><li>SQL</li><li>MySQL</li><li>CTEs &amp; window functions</li><li>BI</li></ul>
+                <div class="wc-foot"><button class="wc-open" type="button" onclick="openProjectModal('pizzahut')">Read the case study <span aria-hidden="true">&rarr;</span></button><a class="wc-gh" href="https://github.com/STARBORN-10/pizza-sales---sql" target="_blank" rel="noopener noreferrer" aria-label="Pizza Hut Sales Analytics on GitHub">GitHub <span aria-hidden="true">&nearr;</span></a></div>
+              </div>
+            </div></div></div>
+          </article>
+        </div>
+
+        <p class="work-more"><a class="link-arrow" href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer">All repositories on GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- ========================= TOOLKIT ========================= -->
+    <section class="section" id="toolkit">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="num">03</span> Toolkit</p>
+          <h2 class="section-title">Skills, with <span class="grad">receipts</span></h2>
+          <p class="section-lede">Every group links to the project where I actually used it.</p>
+        </header>
+        <div class="toolkit-list">
+          <div class="tool-row reveal"><span class="tr-n">01</span><h3>AI &amp; LLMs</h3><ul class="chips"><li>Python</li><li>LLaMA 3</li><li>Ollama</li><li>Groq API</li><li>Google Gemini</li><li>RAG &amp; Embeddings</li><li>Prompt engineering</li></ul><p class="tool-proof"><span>Used in</span><button type="button" class="proof" data-project="autopilot">Autopilot</button><button type="button" class="proof" data-project="medisense">MediSense</button><button type="button" class="proof" data-project="techplusai">TechPlus AI</button></p></div>
+          <div class="tool-row reveal"><span class="tr-n">02</span><h3>Machine learning &amp; CV</h3><ul class="chips"><li>Scikit-learn</li><li>TensorFlow / Keras</li><li>OpenCV</li><li>EasyOCR</li><li>Pandas &amp; NumPy</li><li>Feature engineering</li></ul><p class="tool-proof"><span>Used in</span><button type="button" class="proof" data-project="loandefault">Loan Default</button><button type="button" class="proof" data-project="invoice">Invoice Intelligence</button><button type="button" class="proof" data-project="medisense">MediSense</button></p></div>
+          <div class="tool-row reveal"><span class="tr-n">03</span><h3>Data, SQL &amp; BI</h3><ul class="chips"><li>SQL (MySQL / Postgres / SQLite)</li><li>CTEs &amp; window functions</li><li>Power BI</li><li>Tableau</li><li>Advanced Excel</li><li>Streamlit</li><li>ETL</li></ul><p class="tool-proof"><span>Used in</span><button type="button" class="proof" data-project="retail">Retail KPI</button><button type="button" class="proof" data-project="pizzahut">Pizza Hut SQL</button><button type="button" class="proof" data-project="invoice">Invoice Intelligence</button></p></div>
+          <div class="tool-row reveal"><span class="tr-n">04</span><h3>Automation &amp; integrations</h3><ul class="chips"><li>n8n</li><li>Make.com</li><li>Webhooks</li><li>REST APIs</li><li>Google Sheets API</li><li>Telegram Bot API</li></ul><p class="tool-proof"><span>Used in</span><button type="button" class="proof" data-project="autopilot">Autopilot</button><button type="button" class="proof" data-project="techplusai">TechPlus AI</button></p></div>
+          <div class="tool-row reveal"><span class="tr-n">05</span><h3>Backend &amp; web</h3><ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>React</li><li>JavaScript</li><li>HTML / CSS</li><li>Git &amp; GitHub</li></ul><p class="tool-proof"><span>Used in</span><button type="button" class="proof" data-project="autopilot">Autopilot</button><button type="button" class="proof" data-project="medisense">MediSense</button></p></div>
+          <div class="tool-row reveal"><span class="tr-n">06</span><h3>Embedded &amp; robotics</h3><ul class="chips"><li>ESP32 / ESP8266</li><li>GSR sensors</li><li>C++</li><li>Firebase Realtime DB</li><li>Combat &amp; autonomous robotics</li></ul><p class="tool-proof"><span>Used in</span><button type="button" class="proof" data-project="thirstcheck">ThirstCheck Pro</button></p></div>
+        </div>
+
+        <figure class="creed reveal">
+          <blockquote>Engineering intelligent AI is not merely about tuning model parameters — it is about designing resilient automated pipelines that transform chaotic raw data into dependable decisions.</blockquote>
+          <figcaption>Soham Wadekar · builder's creed</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========================= EXPERIENCE ========================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="num">04</span> Experience &amp; education</p>
+          <h2 class="section-title">Where I've <span class="grad">worked &amp; studied</span></h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="t-item reveal">
+            <div class="t-when"><span>Aug 2026 — Present</span><small>Jaipur, India</small></div>
+            <div class="t-card">
+              <h3>Data Analyst Intern</h3>
+              <p class="t-org">Renu Sharma Foundation</p>
+              <ul>
+                <li><strong>100,000+ transaction analytics.</strong> Built an end-to-end retail pipeline across 8 product categories with SQL, Python (Pandas/NumPy) and Excel/Power BI, surfacing <b>$39.3M+ in revenue</b> and a <b>19.34% average margin</b>.</li>
+                <li><strong>Relational SQL.</strong> Advanced queries with CTEs, multi-table joins, aggregations and window functions for customer segments, regional patterns and order-size trends.</li>
+                <li><strong>Data quality.</strong> Cleaned and validated dirty e-commerce data — nulls, duplicates, type mismatches — with documented before/after audit notebooks.</li>
+                <li><strong>KPI dashboards.</strong> Excel and BI dashboards for category volume and regional margin, built for executive reviews.</li>
+                <li><strong>Churn analysis.</strong> Correlation and outlier analysis on telecom retention data to pinpoint behavioral churn triggers.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="t-item reveal">
+            <div class="t-when"><span>2025 — 2026</span><small>Remote · AICTE portal</small></div>
+            <div class="t-card">
+              <h3>AI / ML &amp; Data Engineering Virtual Intern</h3>
+              <p class="t-org">EduSkills (AICTE) · National Internship Portal</p>
+              <ul>
+                <li><strong>Deep learning &amp; vision.</strong> Trained and tuned CNNs in TensorFlow for image classification and feature extraction.</li>
+                <li><strong>Predictive modeling.</strong> Benchmarked classification, regression and clustering models in Scikit-learn with feature engineering and cross-validated tuning.</li>
+                <li><strong>Data engineering &amp; ETL.</strong> Built transformation pipelines and automated query workflows on MySQL for analytics readiness.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="t-item reveal">
+            <div class="t-when"><span>Jul 2023 — 2027</span><small>Jaipur, Rajasthan</small></div>
+            <div class="t-card">
+              <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <p class="t-org">University of Engineering and Management (UEM), Jaipur</p>
+              <p class="t-note"><strong>CGPA 8.4 / 10</strong> · Minor in Data Science</p>
+              <p class="t-note dim">Machine Learning, Deep Learning, Generative AI, AI Automation, DSA, OOP (C++/Python), DBMS &amp; SQL, Probability &amp; Statistics, Operating Systems.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========================= HONORS ========================= -->
+    <section class="section" id="honors">
+      <div class="container">
+        <header class="section-head split">
+          <div>
+            <p class="kicker"><span class="num">05</span> Beyond the keyboard</p>
+            <h2 class="section-title">17 honors, mostly from <span class="grad">robotics arenas</span></h2>
+            <p class="section-lede">Combat robotics, autonomous racing and innovation challenges across IITs, NITs and IEEE forums, plus the ICAHTE research prize.</p>
+            <p class="tally"><span class="g"><i></i>6 gold</span><span class="s"><i></i>6 silver</span><span class="b"><i></i>3 bronze</span><span class="o"><i></i>2 other finals</span></p>
+          </div>
+          <div class="filters" id="awardFilters" role="group" aria-label="Filter honors by year">
+            <button class="filter active" data-award-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-award-filter="2026" aria-pressed="false">2026</button>
+            <button class="filter" data-award-filter="2025" aria-pressed="false">2025</button>
+            <button class="filter" data-award-filter="2024" aria-pressed="false">2024</button>
+            <button class="filter" data-award-filter="2023" aria-pressed="false">2023</button>
+          </div>
+        </header>
+        <ol class="ledger" id="ledger">
+          <li class="l-row silver reveal" data-year="2026"><span class="l-year">2026</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>ICAHTE — UEM Jaipur</strong><small>Healthcare Technologies &amp; Engineering Conference</small></span><span class="l-result">2nd Prize</span></li>
+          <li class="l-row other reveal" data-year="2026"><span class="l-year">2026</span><span class="l-medal" aria-hidden="true">🏆</span><span class="l-main"><strong>Techfest — IIT Bombay, RoboWars</strong><small>Represented Team Nemesis Robotics &times; Team Xenon</small></span><span class="l-result">Representation</span></li>
+          <li class="l-row bronze reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥉</span><span class="l-main"><strong>BLM Muljal University — Robowar</strong><small>Combat Robotics Championship</small></span><span class="l-result">3rd Place</span></li>
+          <li class="l-row silver reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>BLM Muljal University — Robowar</strong><small>Combat Robotics Championship</small></span><span class="l-result">2nd Place</span></li>
+          <li class="l-row gold reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥇</span><span class="l-main"><strong>UEM Tech Utopia — Death Race</strong><small>High-Speed Obstacle &amp; Autonomous Telemetry</small></span><span class="l-result">1st Place</span></li>
+          <li class="l-row silver reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>JU Rhythm — Robowar</strong><small>Heavyweight Combat Robotics Division</small></span><span class="l-result">15 kg Runner-Up</span></li>
+          <li class="l-row gold reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥇</span><span class="l-main"><strong>JU Rhythm — Robowar</strong><small>Heavyweight Combat Arena Champion</small></span><span class="l-result">15 kg Winner</span></li>
+          <li class="l-row gold reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥇</span><span class="l-main"><strong>JU Rhythm — Robowar</strong><small>Middleweight Combat Robotics Champion</small></span><span class="l-result">8 kg Winner</span></li>
+          <li class="l-row gold reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥇</span><span class="l-main"><strong>JU Rhythm — Robowar</strong><small>Lightweight Feather Combat Champion</small></span><span class="l-result">3 lb Winner</span></li>
+          <li class="l-row gold reveal" data-year="2025"><span class="l-year">2025</span><span class="l-medal" aria-hidden="true">🥇</span><span class="l-main"><strong>ADVItya — IIT Ropar, Robowar</strong><small>National Combat Engineering Champion</small></span><span class="l-result">1st Place</span></li>
+          <li class="l-row silver reveal" data-year="2024"><span class="l-year">2024</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>Technoxian World Robotics Championship — RC Car Race</strong><small>International World Championship Finalist</small></span><span class="l-result">1st Runner-Up / 2nd Place</span></li>
+          <li class="l-row silver reveal" data-year="2024"><span class="l-year">2024</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>TechSpark — IIT Delhi, Robo Sumo</strong><small>Autonomous &amp; High-Torque Sumo Robotics</small></span><span class="l-result">2nd &amp; 🥉 3rd Positions</span></li>
+          <li class="l-row silver reveal" data-year="2024"><span class="l-year">2024</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>Makerfest — JECRC University Jaipur</strong><small>Innovation Challenge &amp; Rapid Prototyping</small></span><span class="l-result">2nd Place</span></li>
+          <li class="l-row other reveal" data-year="2024"><span class="l-year">2024</span><span class="l-medal" aria-hidden="true">🏅</span><span class="l-main"><strong>COEP MindSpark — Take-Off</strong><small>College of Engineering Pune Technical Festival</small></span><span class="l-result">4th Position</span></li>
+          <li class="l-row bronze reveal" data-year="2024"><span class="l-year">2024</span><span class="l-medal" aria-hidden="true">🥉</span><span class="l-main"><strong>AVISHKAR — NIT Karnataka (Surathkal)</strong><small>IoT &amp; Technical Innovation Challenge</small></span><span class="l-result">2nd Runner-Up / 3rd Place</span></li>
+          <li class="l-row bronze reveal" data-year="2024"><span class="l-year">2024</span><span class="l-medal" aria-hidden="true">🥉</span><span class="l-main"><strong>InnoSpark — Chandigarh University &times; IEEE</strong><small>IEEE Student Technical Innovation Forum</small></span><span class="l-result">3rd Place</span></li>
+          <li class="l-row gold reveal" data-year="2023"><span class="l-year">2023</span><span class="l-medal" aria-hidden="true">🥇</span><span class="l-main"><strong>Innovative Bharat IIC Regional Meet — Amity University Rajasthan</strong><small>Ministry of Education Innovation Cell (IIC)</small></span><span class="l-result">1st Place — Best Innovation Stall</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========================= CERTIFICATIONS ========================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="num">06</span> Learning</p>
+          <h2 class="section-title">Certifications</h2>
+        </header>
+        <div class="cert-grid">
+          <div class="cert reveal"><span>NPTEL · IIT Madras</span><h4>Python for Data Science</h4></div>
+          <div class="cert reveal"><span>IBM · Coursera</span><h4>Intro to Deep Learning &amp; Neural Networks with Keras</h4></div>
+          <div class="cert reveal"><span>IBM · Coursera</span><h4>Database and SQL for Data Science with Python</h4></div>
+          <div class="cert reveal"><span>IBM · Coursera</span><h4>Exploratory Data Analysis for Machine Learning</h4></div>
+          <div class="cert reveal"><span>Google Cloud</span><h4>Introduction to Data Analytics on Google Cloud</h4></div>
+          <div class="cert reveal"><span>Google Cloud</span><h4>Introduction to AI &amp; Machine Learning on Google Cloud</h4></div>
+          <div class="cert reveal"><span>LinkedIn Learning</span><h4>Machine Learning with Python: Foundations</h4></div>
+          <div class="cert reveal"><span>AICTE · EduSkills</span><h4>Virtual Internship: AI &amp; Machine Learning</h4></div>
         </div>
       </div>
-    </footer>
+    </section>
 
+    <!-- ========================= CONTACT ========================= -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <p class="kicker"><span class="num">07</span> Contact</p>
+        <h2 class="contact-title">Let's build something <span class="grad">useful</span>.</h2>
+        <p class="section-lede">Open to full-time roles, data and AI automation internships, and freelance projects. I reply fast.</p>
+        <button class="mail-xl" type="button" onclick="copyContact('shwadekar10@gmail.com', 'Email address copied!')" aria-label="Copy email address shwadekar10@gmail.com">
+          <span>shwadekar10@gmail.com</span><small>click to copy</small>
+        </button>
+        <div class="contact-actions">
+          <button class="btn btn-primary btn-lg" type="button" onclick="openContactModal()">Send a message</button>
+          <a class="btn btn-ghost btn-lg" href="https://drive.google.com/file/d/1HkItkV9fam0VU-RiAfXGUH90CFWFBnGW/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View r&eacute;sum&eacute; &nearr;</a>
+        </div>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/soham-wadekar-76bb3a286" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="tel:+918766768668">+91 87667 68668</a></li>
+          <li><span>Jaipur, India &middot; open to relocate</span></li>
+        </ul>
+      </div>
+    </section>
   </main>
 
-  <!-- ==================== INTERACTIVE MODALS ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Soham Wadekar</span>
+      <span class="dim">Built by hand. Press <kbd>Ctrl K</kbd> to jump anywhere.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
 
-  <!-- Project Deep-Dive Modal -->
-  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-dialog">
-      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close dialog">&times;</button>
-      <div class="modal-body" id="projectModalBody">
-        <!-- Injected via JavaScript based on selected project -->
-      </div>
+  <!-- ========================= QUICK-JUMP PALETTE ========================= -->
+  <div class="overlay palette-overlay" id="palette" role="dialog" aria-modal="true" aria-label="Quick navigation" aria-hidden="true">
+    <div class="palette">
+      <input id="paletteInput" type="text" placeholder="Jump to a section, open a project, or run an action…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="paletteList" aria-autocomplete="list">
+      <ul id="paletteList" role="listbox" aria-label="Results"></ul>
+      <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>Esc</kbd> close</span></div>
     </div>
   </div>
 
-  <!-- Contact Message Modal -->
-  <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-sm">
-      <button class="modal-close-btn" id="contactModalCloseBtn" aria-label="Close dialog">&times;</button>
-      <div class="modal-body">
-        <span class="modal-kicker">INITIATE CONVERSATION</span>
-        <h3 class="modal-title">Get In Touch</h3>
-        <p class="modal-desc">Send a direct message or inquiry to Soham Wadekar. You can also reach out directly at <a href="mailto:shwadekar10@gmail.com" class="accent-link">shwadekar10@gmail.com</a>.</p>
-        
-        <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
-          <div class="form-group">
-            <label for="senderName">Your Name</label>
-            <input type="text" id="senderName" name="name" required placeholder="e.g. Alex Henderson">
-          </div>
-          <div class="form-group">
-            <label for="senderEmail">Your Email</label>
-            <input type="email" id="senderEmail" name="email" required placeholder="e.g. alex@company.com">
-          </div>
-          <div class="form-group">
-            <label for="senderSubject">Subject / Role</label>
-            <input type="text" id="senderSubject" name="subject" required placeholder="e.g. AI Automation Engineer Opportunity / Project Inquiry">
-          </div>
-          <div class="form-group">
-            <label for="senderMessage">Message</label>
-            <textarea id="senderMessage" name="message" rows="4" required placeholder="Tell me about the problem, timeline, or position..."></textarea>
-          </div>
-          <button type="submit" class="btn-primary w-100">
-            <span>Send Message via Email Client</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </button>
-        </form>
-      </div>
+  <!-- ========================= CASE-STUDY MODAL ========================= -->
+  <div class="overlay modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" tabindex="-1">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close dialog">&times;</button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ========================= CONTACT MODAL ========================= -->
+  <div class="overlay modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-label="Send a message" aria-hidden="true">
+    <div class="modal modal-sm" tabindex="-1">
+      <button class="modal-close" id="contactModalCloseBtn" aria-label="Close dialog">&times;</button>
+      <p class="kicker">Say hello</p>
+      <h3 class="modal-title">Get in touch</h3>
+      <p class="modal-lede">This opens your email app with the message filled in. Or write directly to <a class="accent-link" href="mailto:shwadekar10@gmail.com">shwadekar10@gmail.com</a>.</p>
+      <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+        <label>Your name<input type="text" id="senderName" name="name" required placeholder="Alex Henderson"></label>
+        <label>Your email<input type="email" id="senderEmail" name="email" required placeholder="alex@company.com"></label>
+        <label>Subject / role<input type="text" id="senderSubject" name="subject" required placeholder="AI Automation Engineer opportunity"></label>
+        <label>Message<textarea id="senderMessage" name="message" rows="4" required placeholder="Tell me about the problem, timeline or position…"></textarea></label>
+        <button type="submit" class="btn btn-primary btn-block">Open email client →</button>
+      </form>
     </div>
   </div>
 
