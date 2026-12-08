@@ -1,7 +1,9 @@
 /**
  * SOHAM WADEKAR — PORTFOLIO
- * Theme · header · spotlight cards · demo player with chapters · filters ·
- * case-study modals (deep-linkable) · Ctrl/Cmd+K palette.
+ * FX toggle · intro · HUD · skyline · header · demo player with chapters ·
+ * filters · case-study modals (deep-linkable) · Ctrl/Cmd+K palette.
+ * The 3D cosmos lives in cosmos.js and talks to this file via window events
+ * ('fx', 'signal', 'projectfilter') and window.openProjectModal.
  * Honors prefers-reduced-motion; keyboard and screen-reader friendly.
  */
 document.addEventListener('DOMContentLoaded', () => {
@@ -12,23 +14,85 @@ document.addEventListener('DOMContentLoaded', () => {
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const behavior = () => (reduceMotion.matches ? 'auto' : 'smooth');
 
-  /* ---------- 1. THEME (dark by default, remembered) ---------- */
-  const THEME_KEY = 'soham_portfolio_theme_v2';
-  const themeToggle = $('#themeToggle');
-  const metaTheme = $('meta[name="theme-color"]');
-  function applyTheme(t) {
-    body.setAttribute('data-theme', t);
-    if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#05070D' : '#F6F7FC');
-    themeToggle?.setAttribute('aria-pressed', String(t === 'dark'));
+  const root = document.documentElement;
+
+  /* ---------- 1. SPACE EFFECTS toggle (remembered; off by default with reduced motion) ---------- */
+  const FX_KEY = 'soham_portfolio_fx_v3';
+  const fxToggle = $('#fxToggle');
+  const storedFx = localStorage.getItem(FX_KEY);
+  let fxOn = storedFx ? storedFx === 'on' : !reduceMotion.matches;
+  function applyFx(announce) {
+    root.classList.toggle('fx-off', !fxOn);
+    fxToggle?.setAttribute('aria-pressed', String(fxOn));
+    window.dispatchEvent(new CustomEvent('fx', { detail: { on: fxOn } }));
+    if (announce) showToast(fxOn ? 'Space effects on' : 'Space effects off');
   }
-  applyTheme(localStorage.getItem(THEME_KEY) || 'dark');
-  function setTheme(t) {
-    applyTheme(t);
-    localStorage.setItem(THEME_KEY, t);
-    showToast(t === 'dark' ? 'Dark theme' : 'Light theme');
+  const toggleFx = () => { fxOn = !fxOn; localStorage.setItem(FX_KEY, fxOn ? 'on' : 'off'); applyFx(true); };
+  window.__fxOn = () => fxOn;
+  fxToggle?.addEventListener('click', toggleFx);
+  applyFx(false);
+
+  /* ---------- 1b. INTRO flicker (once per session), HUD clock, skyline, reticle ---------- */
+  const intro = $('.intro');
+  if (intro && (sessionStorage.getItem('soham_intro') || reduceMotion.matches)) intro.classList.add('skip');
+  sessionStorage.setItem('soham_intro', '1');
+  setTimeout(() => intro?.remove(), 2200);
+
+  const clock = $('#hudClock');
+  if (clock) {
+    const f = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false, timeZone: 'Asia/Kolkata' });
+    const tick = () => { clock.textContent = f.format(new Date()); };
+    tick(); setInterval(() => { if (!document.hidden) tick(); }, 1000);
   }
-  const toggleTheme = () => setTheme(body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-  themeToggle?.addEventListener('click', toggleTheme);
+
+  // Gotham skyline silhouettes, drawn once from a seeded random so each strip is stable
+  $$('[data-skyline]').forEach(el => {
+    let seed = [...el.dataset.skyline].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) >>> 0;
+    const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+    const W = 1600, H = 260;
+    const layer = (cls, minH, maxH, minW, maxW, windows) => {
+      let x = -20, out = '', wins = '';
+      while (x < W + 20) {
+        const w = Math.round(minW + rnd() * (maxW - minW)), h = Math.round(minH + rnd() * (maxH - minH));
+        const y = H - h;
+        let d = `M${x} ${H}V${y}`;
+        const roof = rnd();
+        if (roof < 0.22) d += `h${Math.round(w * 0.2)}v-${14 + Math.round(rnd() * 16)}h${Math.round(w * 0.12)}v14h${Math.round(w * 0.68)}`;
+        else if (roof < 0.4) d += `l${Math.round(w / 2)} -${10 + Math.round(rnd() * 12)}l${Math.round(w / 2)} 10`;
+        else if (roof < 0.5) d += `h${Math.round(w * 0.45)}v-${28 + Math.round(rnd() * 30)}h3v28h${Math.round(w * 0.55) - 3}`;
+        else d += `h${w}`;
+        out += d + `V${H}Z`;
+        if (windows && h > 70) {
+          for (let k = 0; k < 4; k++) if (rnd() < 0.55) wins += `<rect class="win" x="${x + 6 + Math.round(rnd() * (w - 16))}" y="${y + 10 + Math.round(rnd() * (h - 30))}" width="3" height="4" style="animation-delay:${(rnd() * 4).toFixed(2)}s"/>`;
+        }
+        x += w - Math.round(rnd() * 6);
+      }
+      return `<path class="${cls}" d="${out}"/>${wins}`;
+    };
+    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${layer('far', 70, 190, 34, 80, true)}${layer('near', 36, 110, 46, 120, false)}</svg>`;
+  });
+
+  // reticle follows the pointer on fine pointers
+  const reticle = $('#reticle');
+  if (reticle && finePointer.matches) {
+    let rx = 0, ry = 0, rq = false;
+    document.addEventListener('pointermove', e => {
+      rx = e.clientX; ry = e.clientY;
+      reticle.classList.add('on');
+      reticle.classList.toggle('hot', !!e.target.closest?.('a, button, .work-card, .g-label, input, textarea, .chapter'));
+      if (!rq) { rq = true; requestAnimationFrame(() => { rq = false; reticle.style.transform = `translate(${rx}px, ${ry}px)`; }); }
+    }, { passive: true });
+    document.addEventListener('pointerleave', () => reticle.classList.remove('on'));
+  }
+
+  // "Light the signal": the beam flares, then the message form opens
+  $('#signalBtn')?.addEventListener('click', () => {
+    root.classList.add('signal-on');
+    window.dispatchEvent(new CustomEvent('signal'));
+    showToast('Signal lit. Gotham is listening.');
+    setTimeout(() => openContactModal(), reduceMotion.matches ? 0 : 900);
+    setTimeout(() => root.classList.remove('signal-on'), 2600);
+  });
 
   /* ---------- 2. HEADER, MOBILE MENU, PROGRESS ---------- */
   const header = $('#siteHeader');
@@ -37,9 +101,12 @@ document.addEventListener('DOMContentLoaded', () => {
   function onScroll() {
     header.classList.toggle('scrolled', window.scrollY > 8);
     const max = document.documentElement.scrollHeight - window.innerHeight;
-    progress.style.transform = `scaleX(${max > 0 ? Math.min(window.scrollY / max, 1) : 0})`;
+    const pct = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+    progress.style.transform = `scaleX(${pct})`;
+    if (railFill) { railFill.style.transform = `scaleY(${pct})`; railPct.textContent = String(Math.round(pct * 100)).padStart(3, '0'); }
     ticking = false;
   }
+  const railFill = $('#railFill'), railPct = $('#railPct'), railLabel = $('#railLabel');
   window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
@@ -59,11 +126,13 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- 3. NAV SCROLL-SPY ---------- */
   const navLinks = $$('.nav-link');
   const spyMap = { certifications: 'honors' };
+  const RAIL_NAMES = { top: 'Signal', autopilot: 'Case file', work: 'Star map', toolkit: 'Arsenal', experience: 'Record', honors: 'Trophies', certifications: 'Training', contact: 'Contact' };
   if ('IntersectionObserver' in window) {
     const spy = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
         const id = spyMap[entry.target.id] || entry.target.id;
+        if (railLabel) railLabel.textContent = RAIL_NAMES[entry.target.id] || 'Signal';
         navLinks.forEach(l => {
           const on = l.dataset.section === id;
           l.classList.toggle('active', on);
@@ -74,35 +143,17 @@ document.addEventListener('DOMContentLoaded', () => {
     $$('main section[id]').forEach(s => spy.observe(s));
   }
 
-  /* ---------- 4. POINTER EFFECTS: spotlight cards, cursor glow, hero parallax ---------- */
-  document.addEventListener('pointermove', e => {
-    const card = e.target.closest?.('.spot');
-    if (card) {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--mx', `${e.clientX - r.left}px`);
-      card.style.setProperty('--my', `${e.clientY - r.top}px`);
-    }
-  }, { passive: true });
-
-  const glow = $('#cursorGlow');
-  if (glow && finePointer.matches && !reduceMotion.matches) {
-    let gx = 0, gy = 0, raf = 0;
-    window.addEventListener('pointermove', e => {
-      gx = e.clientX; gy = e.clientY;
-      glow.classList.add('on');
-      if (!raf) raf = requestAnimationFrame(() => { glow.style.transform = `translate(${gx}px, ${gy}px)`; raf = 0; });
+  /* ---------- 4. HERO PARALLAX ---------- */
+  // hero: the name and the portrait drift in opposite directions
+  const heroEl = $('#top'), heroName = $('.hero-name'), heroImg = $('.portrait-img');
+  if (heroEl && heroName && heroImg && finePointer.matches && !reduceMotion.matches) {
+    heroEl.addEventListener('pointermove', e => {
+      const r = heroEl.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      heroName.style.transform = `translate(${x * -26}px, ${y * -12}px)`;
+      heroImg.style.transform = `translate(${x * 16}px, ${y * 7}px)`;
     }, { passive: true });
-  }
-
-  const stage = $('#portraitStage');
-  if (stage && finePointer.matches && !reduceMotion.matches) {
-    const chips = $$('.float-chip', stage);
-    stage.addEventListener('pointermove', e => {
-      const r = stage.getBoundingClientRect();
-      const x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
-      chips.forEach(c => { const d = parseFloat(c.dataset.depth || '0.05'); c.style.transform = `translate(${x * d}px, ${y * d}px)`; });
-    });
-    stage.addEventListener('pointerleave', () => chips.forEach(c => { c.style.transform = ''; }));
+    heroEl.addEventListener('pointerleave', () => { heroName.style.transform = ''; heroImg.style.transform = ''; });
   }
 
   /* ---------- 5. REVEAL ON SCROLL + COUNTERS ---------- */
@@ -232,6 +283,18 @@ document.addEventListener('DOMContentLoaded', () => {
     }));
     paintPlayer();
   }
+  // Mini player: once the demo has started, it follows you down the page.
+  const slot = $('.player-slot');
+  if (slot && player && video && 'IntersectionObserver' in window) {
+    let dismissed = false;
+    new IntersectionObserver(([en]) => {
+      const away = !en.isIntersecting;
+      if (!away) dismissed = false;
+      player.classList.toggle('mini', away && player.classList.contains('started') && !video.ended && !dismissed);
+    }, { threshold: 0.15 }).observe(slot);
+    $('#miniExpand')?.addEventListener('click', () => slot.scrollIntoView({ block: 'center', behavior: behavior() }));
+    $('#miniClose')?.addEventListener('click', () => { video.pause(); dismissed = true; player.classList.remove('mini'); });
+  }
   window.watchDemo = () => {
     closeProjectModal();
     player?.scrollIntoView({ block: 'center', behavior: behavior() });
@@ -257,6 +320,7 @@ document.addEventListener('DOMContentLoaded', () => {
       buttons.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', String(b === btn)); });
       const v = btn.getAttribute(attr);
       items.forEach(it => setShown(it, v === 'all' || it.getAttribute(itemAttr) === v));
+      if (attr === 'data-filter') window.dispatchEvent(new CustomEvent('projectfilter', { detail: { filter: v } }));
     }));
   }
   bindFilter($('#projectFilters'), 'data-filter', $$('.work-card'), 'data-category');
@@ -271,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
     el.classList.add('open');
     el.setAttribute('aria-hidden', 'false');
     body.style.overflow = 'hidden';
-    requestAnimationFrame(() => (focusTarget || $(FOCUSABLE, el) || el).focus({ preventScroll: true }));
+    (focusTarget || $(FOCUSABLE, el) || el).focus({ preventScroll: true });  // focus() forces style recalc, so no rAF needed
   }
   function closeDialog(el) {
     if (!el || !el.classList.contains('open')) return;
@@ -298,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectDatabase = {
     autopilot: {
       num: "01",
-      name: "JOB APPLICATION AUTOPILOT",
+      name: "Job Application Autopilot",
       subtitle: "From a Make.com prototype to a full-stack job-search agent",
       award: "⭐ Flagship project · 2:40 narrated demo",
       overview: "Placement-season job hunting is mostly copy work: searching the same portals every morning, reading long descriptions only to find “5+ years required”, and rewriting the same cover letter. Version 1 was a Make.com workflow (job portals → Gemini scoring and cover letter → Google Sheets, with Telegram alerts and a FastAPI + SQLite + React tracking dashboard). It worked, until one run burned 36 operations and 171 credits, runs started failing, and the AI scored almost every job between 8.5 and 9. Version 2 was rebuilt with a teammate on our own Python + FastAPI backend, with a score you can actually explain.",
@@ -315,7 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     medisense: {
       num: "02",
-      name: "MEDISENSE",
+      name: "MediSense",
       subtitle: "AI Medical Report Analyzer & Clinical OCR Pipeline",
       award: "🥈 2nd Prize Award — ICAHTE-2026 International Conference",
       overview: "MediSense is an end-to-end intelligent healthcare data pipeline designed to democratize medical report interpretation for patients while relieving clinician workloads. It parses unstructured, high-variance scanned PDF/image clinical reports, cleans and aligns diagnostic values, and generates clear, jargon-free health summaries with localized guidance.",
@@ -331,7 +395,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     invoice: {
       num: "03",
-      name: "INVOICE INTELLIGENCE SYSTEM",
+      name: "Invoice Intelligence System",
       subtitle: "SQL-Backed ETL Pipeline & Statistical Anomaly Detection",
       award: "Enterprise Grade Solution",
       overview: "An automated invoice auditing and freight cost estimation pipeline developed to eliminate financial leakages and streamline vendor settlements. Built with an automated Python/SQL ETL foundation, the system flags suspicious billing discrepancies and predicts fair shipping freight expenditures.",
@@ -346,7 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     techplusai: {
       num: "04",
-      name: "TECHPLUS AI",
+      name: "TechPlus AI",
       subtitle: "Autonomous News Aggregation & LLM Synthesis Engine",
       award: "Autonomous AI Automation Pipeline",
       overview: "A continuous, zero-maintenance content workflow orchestrated using n8n and Make.com. The automation polls multi-source technical RSS feeds, applies deduplication logic, extracts core tech breakthroughs, generates structured editorial summaries using Groq API (LLaMA 3), and logs publication-ready briefings.",
@@ -362,7 +426,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     retail: {
       num: "05",
-      name: "RETAIL SALES & INVENTORY PIPELINE",
+      name: "Retail Sales & Inventory Pipeline",
       subtitle: "100,000+ Multi-Category Transaction Analytics Engine",
       award: "Production Project @ Renu Sharma Foundation",
       overview: "A comprehensive data analysis and business intelligence initiative analyzing 100,000+ retail transactions across 8 product categories. Surfaced $39.3M+ in gross revenue and a 19.34% average margin through multi-tier SQL scripts and executive KPI dashboards.",
@@ -377,7 +441,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     loandefault: {
       num: "06",
-      name: "LOAN DEFAULT RISK PREDICTOR",
+      name: "Loan Default Risk Predictor",
       subtitle: "Credit Risk Classification & Supervised ML Pipeline",
       award: "Machine Learning Pipeline",
       overview: "A production-oriented credit risk assessment framework designed to predict loan default probabilities for prospective borrowers. Incorporates complete end-to-end data preparation, outlier treatment, class imbalance mitigation, and model benchmarking.",
@@ -392,7 +456,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     thirstcheck: {
       num: "07",
-      name: "THIRSTCHECK PRO",
+      name: "ThirstCheck Pro",
       subtitle: "IoT Real-Time Hydration Telemetry & Web Dashboard",
       award: "IoT Engineering Project",
       overview: "A wearable embedded telemetry device that continuously measures dermal conductivity via Galvanic Skin Response (GSR) to monitor dehydration levels in active environments. Synchronizes sensor telemetry directly to Google Firebase Realtime Database for responsive browser monitoring.",
@@ -407,7 +471,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     pizzahut: {
       num: "08",
-      name: "PIZZA HUT SALES ANALYTICS",
+      name: "Pizza Hut Sales Analytics",
       subtitle: "Relational SQL Data Modeling & Peak Order Profiling",
       award: "SQL Query Mastery",
       overview: "An in-depth enterprise database exploration analyzing pizza order distributions, inventory requirements, and customer purchasing patterns across high-volume sales datasets using MySQL.",
@@ -523,7 +587,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { group: 'Action', label: 'Open résumé', hint: 'Google Drive', run: () => window.open(RESUME, '_blank', 'noopener') },
     { group: 'Action', label: 'Copy email address', hint: 'shwadekar10@gmail.com', run: () => copyContact('shwadekar10@gmail.com', 'Email address copied!') },
     { group: 'Action', label: 'Send a message', run: () => openContactModal() },
-    { group: 'Action', label: 'Toggle light / dark theme', run: toggleTheme },
+    { group: 'Action', label: 'Toggle space effects', hint: 'stars · planets', run: toggleFx },
+    { group: 'Action', label: 'Light the signal', run: () => { go('contact')(); setTimeout(() => $('#signalBtn')?.click(), reduceMotion.matches ? 0 : 700); } },
     { group: 'Link', label: 'GitHub profile', hint: 'STARBORN-10', run: () => window.open('https://github.com/STARBORN-10', '_blank', 'noopener') },
     { group: 'Link', label: 'LinkedIn profile', run: () => window.open('https://www.linkedin.com/in/soham-wadekar-76bb3a286', '_blank', 'noopener') }
   ];
@@ -537,7 +602,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!visible.length) {
       const li = document.createElement('li');
       li.className = 'palette-empty';
-      li.textContent = 'No matches. Try “demo”, “resume” or “theme”.';
+      li.textContent = 'No matches. Try “demo”, “resume” or “signal”.';
       paletteList.appendChild(li);
       return;
     }
