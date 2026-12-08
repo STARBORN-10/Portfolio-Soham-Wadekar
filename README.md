@@ -23,9 +23,10 @@
 ---
 
 ## 🚀 Project Layout
-- `index.html` — single-page layout built around the **Job Application Autopilot demo**: hero, flagship demo section (video player + chapters, V1→V2 story, pipeline), selected work, toolkit, experience, honors ledger, certifications and contact. SEO/social meta and JSON-LD `Person` data included.
-- `styles.css` — dark-first "midnight pipeline" design system with a light theme (CSS variables on `[data-theme]`), responsive down to phones.
-- `script.js` — custom video player (chapters, scrubber with chapter ticks, deep seek), theme toggle, filters, accessible case-study modals (focus trap, `#project-<id>` deep links), scroll-spy and reveal animations, and a **Ctrl/Cmd + K** quick-jump palette. Honors `prefers-reduced-motion`.
+- `index.html` — one page, "Gotham above the stars": a Bat-signal hero with the portrait, a flagship **Job Application Autopilot** demo (player, chapter list, v1-vs-v2 table, animated five-step flow), a **3D star map** where every project is a planet orbiting the signal (with the plain project index below it), a typographic skills table, experience, honors ledger, certifications and a "Light the signal" contact scene. SEO/social meta and JSON-LD `Person` data included.
+- `styles.css` — design system: Big Shoulders Display + Chakra Petch + Geist, signal yellow (`--hl`) on blue-black, chamfered corners, HUD details, skyline silhouettes. Fallback styles for `.no-webgl` and `.fx-off`.
+- `cosmos.js` — the 3D layer (three.js r160, vendored in `assets/vendor/`, no CDN): a scroll-driven starfield / nebula / ringed planet / asteroid belt behind the page, and the interactive project star map (hover, click, drag to tilt, category filter dimming). No WebGL or a failed import falls back to the plain page; reduced motion or the header **FX** toggle renders a static frame.
+- `script.js` — custom video player with chapters, **floating mini-player** while the demo plays, FX toggle, intro flicker, HUD clock, generated skyline, project filters, accessible case-study modals (focus trap, `#project-<id>` deep links), scroll-driven flow animation, hero parallax and a **Ctrl/Cmd + K** quick-jump palette. Honors `prefers-reduced-motion`.
 - `assets/` — `job-autopilot-demo.mp4` (the demo, `preload="none"` so it only downloads on play), `demo-poster.webp`, `chapters/ch1-9.webp`, WebP portraits and the 1200×630 `og-image.jpg`.
 - `dev-server.mjs` — tiny local server with HTTP Range support (needed to seek in the video). `python -m http.server` does **not** work for the video.
 - `_archive/` — original PNG sources and the matting script; excluded from deployment via `.vercelignore`.
@@ -33,7 +34,7 @@
 
 **Run locally:** `node dev-server.mjs` then open http://127.0.0.1:8765
 
-**Adding a project:** add a card in `index.html` (with a `data-id`) and a matching entry in `projectDatabase` in `script.js`; it then shows up in the modal, the deep links and the Ctrl+K palette automatically.
+**Adding a project:** add a card in `index.html` (with a `data-id`) and a matching entry in `projectDatabase` in `script.js`; it then shows up in the modal, the deep links, the Ctrl+K palette and (as a new planet, up to 7 orbit slots) the star map automatically.
 
 ---
 
