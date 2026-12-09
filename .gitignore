@@ -29,3 +29,6 @@ profilepicture_cutout.png
 moreiinfo.txt
 
 .vercel
+
+# Python wheel packages
+*.whl
