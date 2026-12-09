@@ -6,7 +6,7 @@
   <title>Soham Wadekar | AI & ML Engineer • Data Analyst • AI Automation</title>
   <meta name="description" content="Soham Wadekar — AI & ML engineer, data analyst and automation builder from Jaipur. Watch the demo of Job Application Autopilot, a full-stack job-search agent, plus LLM pipelines, clinical OCR and SQL analytics projects.">
   <meta name="author" content="Soham Wadekar">
-  <meta name="theme-color" content="#04050a">
+  <meta name="theme-color" content="#020611">
   <meta name="color-scheme" content="dark">
 
   <meta property="og:title" content="Soham Wadekar | AI & ML Engineer • Data Analyst">
@@ -14,7 +14,7 @@
   <meta property="og:image" content="assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Soham Wadekar in front of a glowing Bat-signal over a night skyline, with the title: I turn messy data into working AI systems">
+  <meta property="og:image:alt" content="Soham Wadekar portrait dissolving into green particles in space, with the title: I turn messy data into working AI systems">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Soham Wadekar | AI & ML Engineer • Data Analyst">
@@ -42,19 +42,27 @@
 
   <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2304050a'/><ellipse cx='50' cy='50' rx='46' ry='34' fill='%23ffd60a'/><g transform='translate(14 33) scale(.36)' fill='%2304050a'><path id='b' d='M100 30 L107 4 L113 23 Q128 22 146 16 Q176 6 198 30 Q192 44 184 55 Q178 49 170 60 Q162 52 152 68 Q142 58 130 76 Q121 64 112 62 Q108 72 100 90 Z'/><use href='%23b' transform='translate(200 0) scale(-1 1)'/></g></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2304070a'/><ellipse cx='50' cy='50' rx='40' ry='15' transform='rotate(-16 50 50)' fill='none' stroke='%234cc9ff' stroke-width='5'/><circle cx='50' cy='50' r='13' fill='%234cc9ff'/></svg>">
 </head>
 <body data-theme="dark">
 
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="bat-half" fill="currentColor" d="M100 30 L107 4 L113 23 Q128 22 146 16 Q176 6 198 30 Q192 44 184 55 Q178 49 170 60 Q162 52 152 68 Q142 58 130 76 Q121 64 112 62 Q108 72 100 90 Z"/><symbol id="bat" viewBox="0 0 200 100"><use href="#bat-half"/><use href="#bat-half" transform="translate(200 0) scale(-1 1)"/></symbol></defs></svg>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="bat" viewBox="0 0 200 100"><g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><ellipse cx="100" cy="50" rx="92" ry="26" transform="rotate(-16 100 50)"/></g><circle cx="100" cy="50" r="24" fill="currentColor"/><circle cx="176" cy="30" r="6" fill="currentColor"/></symbol></defs></svg>
 
   <canvas id="cosmos" aria-hidden="true"></canvas>
   <div class="vignette" aria-hidden="true"></div>
-  <div class="intro" aria-hidden="true"><svg viewBox="0 0 200 100"><use href="#bat"/></svg><span>Signal acquired</span></div>
+  <div class="intro" aria-hidden="true"><svg viewBox="0 0 200 100"><use href="#bat"/></svg><span>Entering orbit</span></div>
   <div class="reticle" id="reticle" aria-hidden="true"><i></i></div>
 
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="overlay lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <div class="modal lightbox">
+      <button class="modal-close" id="lightboxClose" aria-label="Close photo">&times;</button>
+      <img id="lightboxImg" alt="">
+      <p class="lightbox-cap"><b id="lightboxTitle"></b><span id="lightboxSub"></span></p>
+      <div class="lightbox-nav"><button class="btn btn-ghost btn-sm" id="lightboxPrev" type="button">&larr; Prev</button><span id="lightboxCount"></span><button class="btn btn-ghost btn-sm" id="lightboxNext" type="button">Next &rarr;</button></div>
+    </div>
+  </div>
   <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
   <aside class="rail" aria-hidden="true"><span class="rail-label" id="railLabel">Signal</span><span class="rail-track"><i id="railFill"></i></span><span class="rail-pct" id="railPct">000</span></aside>
@@ -111,18 +119,25 @@
     <section class="hero" id="top">
       <div class="container hero-wrap">
         <div class="hud-top">
-          <span class="hud-tag">// Signal acquired</span>
+          <span class="hud-tag">// Entering orbit</span>
           <span class="hud-mid">AI &amp; ML Engineer &middot; Data Analyst &middot; Automation</span>
           <span class="status-pill"><span class="status-dot"></span>Open to full-time roles &middot; Jaipur, India</span>
         </div>
 
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://www.linkedin.com/in/soham-wadekar-76bb3a286" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.78 2.66 4.78 6.1v5.35h-4v-4.75c0-1.13-.02-2.6-1.58-2.6-1.58 0-1.82 1.24-1.82 2.52v4.83h-4v-11z"/></svg></a></li>
+          <li><a href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a></li>
+          <li><a href="mailto:shwadekar10@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></a></li>
+        </ul>
+
         <div class="hero-stage">
-          <div class="signal" aria-hidden="true"><span class="rays"></span><span class="sig-disc"><svg class="sig-bat" viewBox="0 0 200 100"><use href="#bat"/></svg></span></div>
+          <div class="signal" aria-hidden="true"><span class="orb"></span><span class="orbit o1"></span><span class="orbit o2"></span><span class="orbit o3"></span></div>
           <figure class="portrait-stage" id="portraitStage">
-            <img src="assets/portrait-640.webp"
-                 srcset="assets/portrait-420.webp 420w, assets/portrait-640.webp 640w, assets/portrait-1015.webp 1015w"
-                 sizes="(max-width: 900px) 70vw, 460px" width="1015" height="1549"
+            <img src="assets/me-720.webp"
+                 srcset="assets/me-480.webp 480w, assets/me-720.webp 720w, assets/me-1000.webp 1000w"
+                 sizes="(max-width: 980px) 70vw, 520px" width="1000" height="1203" data-gl="assets/me-1000.webp"
                  alt="Portrait of Soham Wadekar" class="portrait-img" fetchpriority="high" decoding="async">
+            <canvas class="portrait-gl" aria-hidden="true"></canvas>
             <figcaption class="fig-cap">Subject 01 &mdash; Jaipur, IN</figcaption>
           </figure>
 
@@ -140,7 +155,7 @@
               <a class="link-arrow" href="https://drive.google.com/file/d/1HkItkV9fam0VU-RiAfXGUH90CFWFBnGW/view?usp=drive_link" target="_blank" rel="noopener noreferrer">R&eacute;sum&eacute; <span aria-hidden="true">&nearr;</span></a>
             </div>
           </div>
-          <span class="skyline" data-skyline="hero" aria-hidden="true"></span>
+          <span class="skyline" aria-hidden="true"></span>
         </div>
 
         <dl class="hero-metrics">
@@ -159,7 +174,8 @@
 
       <div class="marquee" aria-label="Technologies I work with">
         <div class="marquee-track">
-          <div class="marquee-set"><span>Python</span><span>FastAPI</span><span>React</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Pandas</span><span>Scikit-learn</span><span>TensorFlow</span><span>OpenCV</span><span>EasyOCR</span><span>LLaMA 3</span><span>Ollama</span><span>Gemini</span><span>Groq</span><span>RAG</span><span>n8n</span><span>Make.com</span><span>Firebase</span><span>ESP32</span><span>Git</span></div><div class="marquee-set" aria-hidden="true"><span>Python</span><span>FastAPI</span><span>React</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Pandas</span><span>Scikit-learn</span><span>TensorFlow</span><span>OpenCV</span><span>EasyOCR</span><span>LLaMA 3</span><span>Ollama</span><span>Gemini</span><span>Groq</span><span>RAG</span><span>n8n</span><span>Make.com</span><span>Firebase</span><span>ESP32</span><span>Git</span></div>
+          <div class="marquee-set"><span><i class="ti" style="--i:url(assets/logos/python.svg)" aria-hidden="true"></i>Python</span><span><i class="ti" style="--i:url(assets/logos/fastapi.svg)" aria-hidden="true"></i>FastAPI</span><span><i class="ti" style="--i:url(assets/logos/react.svg)" aria-hidden="true"></i>React</span><span><i class="ti" style="--i:url(assets/logos/sql.svg)" aria-hidden="true"></i>SQL</span><span><i class="ti" style="--i:url(assets/logos/powerbi.svg)" aria-hidden="true"></i>Power BI</span><span><i class="ti" style="--i:url(assets/logos/tableau.svg)" aria-hidden="true"></i>Tableau</span><span><i class="ti" style="--i:url(assets/logos/pandas.svg)" aria-hidden="true"></i>Pandas</span><span><i class="ti" style="--i:url(assets/logos/scikitlearn.svg)" aria-hidden="true"></i>Scikit-learn</span><span><i class="ti" style="--i:url(assets/logos/tensorflow.svg)" aria-hidden="true"></i>TensorFlow</span><span><i class="ti" style="--i:url(assets/logos/opencv.svg)" aria-hidden="true"></i>OpenCV</span><span><i class="ti" style="--i:url(assets/logos/ocr.svg)" aria-hidden="true"></i>EasyOCR</span><span><i class="ti" style="--i:url(assets/logos/meta.svg)" aria-hidden="true"></i>LLaMA 3</span><span><i class="ti" style="--i:url(assets/logos/ollama.svg)" aria-hidden="true"></i>Ollama</span><span><i class="ti" style="--i:url(assets/logos/googlegemini.svg)" aria-hidden="true"></i>Gemini</span><span><i class="ti" style="--i:url(assets/logos/groq.svg)" aria-hidden="true"></i>Groq</span><span><i class="ti" style="--i:url(assets/logos/rag.svg)" aria-hidden="true"></i>RAG</span><span><i class="ti" style="--i:url(assets/logos/n8n.svg)" aria-hidden="true"></i>n8n</span><span><i class="ti" style="--i:url(assets/logos/make.svg)" aria-hidden="true"></i>Make.com</span><span><i class="ti" style="--i:url(assets/logos/firebase.svg)" aria-hidden="true"></i>Firebase</span><span><i class="ti" style="--i:url(assets/logos/espressif.svg)" aria-hidden="true"></i>ESP32</span><span><i class="ti" style="--i:url(assets/logos/git.svg)" aria-hidden="true"></i>Git</span></div>
+          <div class="marquee-set" aria-hidden="true"><span><i class="ti" style="--i:url(assets/logos/python.svg)" aria-hidden="true"></i>Python</span><span><i class="ti" style="--i:url(assets/logos/fastapi.svg)" aria-hidden="true"></i>FastAPI</span><span><i class="ti" style="--i:url(assets/logos/react.svg)" aria-hidden="true"></i>React</span><span><i class="ti" style="--i:url(assets/logos/sql.svg)" aria-hidden="true"></i>SQL</span><span><i class="ti" style="--i:url(assets/logos/powerbi.svg)" aria-hidden="true"></i>Power BI</span><span><i class="ti" style="--i:url(assets/logos/tableau.svg)" aria-hidden="true"></i>Tableau</span><span><i class="ti" style="--i:url(assets/logos/pandas.svg)" aria-hidden="true"></i>Pandas</span><span><i class="ti" style="--i:url(assets/logos/scikitlearn.svg)" aria-hidden="true"></i>Scikit-learn</span><span><i class="ti" style="--i:url(assets/logos/tensorflow.svg)" aria-hidden="true"></i>TensorFlow</span><span><i class="ti" style="--i:url(assets/logos/opencv.svg)" aria-hidden="true"></i>OpenCV</span><span><i class="ti" style="--i:url(assets/logos/ocr.svg)" aria-hidden="true"></i>EasyOCR</span><span><i class="ti" style="--i:url(assets/logos/meta.svg)" aria-hidden="true"></i>LLaMA 3</span><span><i class="ti" style="--i:url(assets/logos/ollama.svg)" aria-hidden="true"></i>Ollama</span><span><i class="ti" style="--i:url(assets/logos/googlegemini.svg)" aria-hidden="true"></i>Gemini</span><span><i class="ti" style="--i:url(assets/logos/groq.svg)" aria-hidden="true"></i>Groq</span><span><i class="ti" style="--i:url(assets/logos/rag.svg)" aria-hidden="true"></i>RAG</span><span><i class="ti" style="--i:url(assets/logos/n8n.svg)" aria-hidden="true"></i>n8n</span><span><i class="ti" style="--i:url(assets/logos/make.svg)" aria-hidden="true"></i>Make.com</span><span><i class="ti" style="--i:url(assets/logos/firebase.svg)" aria-hidden="true"></i>Firebase</span><span><i class="ti" style="--i:url(assets/logos/espressif.svg)" aria-hidden="true"></i>ESP32</span><span><i class="ti" style="--i:url(assets/logos/git.svg)" aria-hidden="true"></i>Git</span></div>
         </div>
       </div>
     </section>
@@ -310,9 +326,9 @@
       <div class="container">
         <header class="section-head split">
           <div>
-            <p class="kicker"><span class="num">002</span> Star map &middot; Selected work</p>
-            <h2 class="section-title">Every project, <span class="grad">in orbit</span></h2>
-            <p class="section-lede">LLM and OCR pipelines, automation, SQL analytics and IoT hardware. Each planet is a project: hover to inspect it, click to open the case file. The index below lists them all.</p>
+            <p class="kicker"><span class="num">002</span> Constellation &middot; Selected work</p>
+            <h2 class="section-title">Every build, <span class="grad">one network</span></h2>
+            <p class="section-lede">LLM and OCR pipelines, automation, SQL analytics and IoT hardware. Each node is a repository and the lines connect shared technology. Hover to inspect, click to open the case file or the source. The index below lists every one.</p>
           </div>
           <div class="filters" id="projectFilters" role="group" aria-label="Filter projects by category">
             <button class="filter active" data-filter="all" aria-pressed="true">All <span>7</span></button>
@@ -322,11 +338,18 @@
           </div>
         </header>
 
-        <div class="galaxy" id="galaxy" role="group" aria-label="Interactive map: each planet is a project. The same projects are listed below.">
+        <div class="galaxy" id="galaxy" role="group" aria-label="Interactive constellation: each node is a project or repository, lines connect shared technology. The same projects are listed below.">
           <canvas class="galaxy-canvas" aria-hidden="true"></canvas>
           <div class="galaxy-labels"></div>
-          <p class="galaxy-hint" aria-hidden="true"><span>Drag to tilt</span><span>Hover a planet</span><span>Click to open</span></p>
-          <ul class="galaxy-legend" aria-hidden="true"><li class="lg-ai">AI &amp; Automation</li><li class="lg-data">Data &amp; SQL</li><li class="lg-iot">IoT</li></ul>
+          <div class="const-panel" id="constPanel" aria-live="polite">
+            <p class="cp-cat"><i></i><span>Network</span></p>
+            <h3 class="cp-name">18 builds, linked</h3>
+            <p class="cp-desc">Hover or tap a node to see what it is and what it shares with its neighbours.</p>
+            <ul class="cp-tags"></ul>
+            <button class="cp-go" type="button" hidden></button>
+          </div>
+          <p class="galaxy-hint" aria-hidden="true"><span>Drag to rotate</span><span>Hover a node</span><span>Click to open</span></p>
+          <ul class="galaxy-legend" aria-hidden="true"><li class="lg-ai">AI &amp; automation</li><li class="lg-data">Data &amp; SQL</li><li class="lg-iot">IoT</li><li class="lg-other">Tools &amp; learning</li></ul>
         </div>
 
         <div class="work-list" id="workGrid">
@@ -431,6 +454,22 @@
         </div>
 
         <p class="work-more"><a class="link-arrow" href="https://github.com/STARBORN-10" target="_blank" rel="noopener noreferrer">All repositories on GitHub <span aria-hidden="true">↗</span></a></p>
+              <div class="repos" id="repos">
+          <h3 class="repos-title">More from the lab <span>10 more repositories</span></h3>
+          <ul class="repo-list" id="repoList">
+          <li data-name="RAG Notes Assistant" data-cat="ai" data-tags="llm,rag,langchain,faiss" data-lang="Python" data-url="https://github.com/STARBORN-10/RAG-Based-Notes-Assistant-"><a class="repo" href="https://github.com/STARBORN-10/RAG-Based-Notes-Assistant-" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="ai"></i>Python</span><h4>RAG Notes Assistant</h4><p>Answers questions from your study notes (PDF and text) using embeddings, FAISS vector search and an LLM through LangChain.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="GlobeAI" data-cat="ai" data-tags="llm,agent,api" data-lang="Python" data-url="https://github.com/STARBORN-10/Global-AI-Agent"><a class="repo" href="https://github.com/STARBORN-10/Global-AI-Agent" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="ai"></i>Python</span><h4>GlobeAI</h4><p>Conversational Python agent with live web search (DuckDuckGo) and worldwide weather (Open-Meteo), built in an agentic-AI workshop.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="CineSage" data-cat="ai" data-tags="llm,langchain,streamlit,groq" data-lang="Python" data-url="https://github.com/STARBORN-10/CineSage"><a class="repo" href="https://github.com/STARBORN-10/CineSage" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="ai"></i>Python</span><h4>CineSage</h4><p>AI movie chatbot (LangChain, Groq, Streamlit) that also extracts structured movie facts from text with Pydantic.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="TOI News Automation" data-cat="ai" data-tags="automation,n8n,scraping" data-lang="JavaScript" data-url="https://github.com/STARBORN-10/TOI-News-Automation"><a class="repo" href="https://github.com/STARBORN-10/TOI-News-Automation" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="ai"></i>JavaScript</span><h4>TOI News Automation</h4><p>n8n pipeline that scrapes Times of India headlines, processes them and stores them in Google Sheets.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="Agentic AI Project 1" data-cat="ai" data-tags="llm,agent" data-lang="HTML" data-url="https://github.com/STARBORN-10/Agentic-Ai-Project-1"><a class="repo" href="https://github.com/STARBORN-10/Agentic-Ai-Project-1" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="ai"></i>HTML</span><h4>Agentic AI Project 1</h4><p>An early agentic-AI experiment with an HTML front end.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="Forest Fire" data-cat="data" data-tags="ml,notebook" data-lang="Jupyter Notebook" data-url="https://github.com/STARBORN-10/forestfire"><a class="repo" href="https://github.com/STARBORN-10/forestfire" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="data"></i>Jupyter Notebook</span><h4>Forest Fire</h4><p>Jupyter notebook project on forest-fire data.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="HiddenInk" data-cat="other" data-tags="steganography,tkinter,security" data-lang="Python" data-url="https://github.com/STARBORN-10/Hiddenink"><a class="repo" href="https://github.com/STARBORN-10/Hiddenink" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="other"></i>Python</span><h4>HiddenInk</h4><p>Image steganography app: hide and reveal secret messages inside images with LSB encoding, through a Tkinter interface.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="Air Canvas" data-cat="other" data-tags="cv,opencv" data-lang="Python" data-url="https://github.com/STARBORN-10/Air-Canvas"><a class="repo" href="https://github.com/STARBORN-10/Air-Canvas" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="other"></i>Python</span><h4>Air Canvas</h4><p>Python project in the Air Canvas repository. Details are in the repo.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="Weather App" data-cat="other" data-tags="api" data-lang="Python" data-url="https://github.com/STARBORN-10/Weather-App"><a class="repo" href="https://github.com/STARBORN-10/Weather-App" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="other"></i>Python</span><h4>Weather App</h4><p>A weather application written in Python.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          <li data-name="Django Learnings" data-cat="other" data-tags="django,web" data-lang="Python" data-url="https://github.com/STARBORN-10/Django-Learnings"><a class="repo" href="https://github.com/STARBORN-10/Django-Learnings" target="_blank" rel="noopener noreferrer"><span class="repo-meta"><i data-cat="other"></i>Python</span><h4>Django Learnings</h4><p>Practice repository from learning the Django web framework.</p><span class="repo-go">GitHub &nearr;</span></a></li>
+          </ul>
+          <p class="repos-foot"><a class="link-arrow" href="https://github.com/STARBORN-10?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories on GitHub <span aria-hidden="true">&nearr;</span></a></p>
+        </div>
       </div>
     </section>
 
@@ -524,6 +563,40 @@
             <button class="filter" data-award-filter="2023" aria-pressed="false">2023</button>
           </div>
         </header>
+        <div class="belt" id="belt" role="group" aria-label="Photo belt of competition moments. Drag or hover; click a photo to enlarge.">
+          <span class="belt-bg" aria-hidden="true"></span>
+          <canvas class="belt-canvas" aria-hidden="true"></canvas>
+          <p class="belt-cap" id="beltCap" aria-hidden="true"><b></b><span></span></p>
+          <p class="belt-hint" aria-hidden="true"><span>Drag to scrub</span><span>Hover to focus</span><span>Click to enlarge</span></p>
+          <ul class="belt-list">
+            <li><button type="button" data-i="1" data-cap="Podium haul" data-sub="Four trophies, one season" data-lg="assets/achievements/a01-l.webp" aria-label="View photo: Podium haul"><img src="assets/achievements/a01.webp" width="480" height="640" alt="Podium haul — Four trophies, one season" loading="lazy" decoding="async"><span><b>Podium haul</b> Four trophies, one season</span></button></li>
+            <li><button type="button" data-i="2" data-cap="Technoxian World Cup 2024" data-sub="1st Runner-Up · RC Electric Car Racing" data-lg="assets/achievements/a02-l.webp" aria-label="View photo: Technoxian World Cup 2024"><img src="assets/achievements/a02.webp" width="512" height="640" alt="Technoxian World Cup 2024 — 1st Runner-Up · RC Electric Car Racing" loading="lazy" decoding="async"><span><b>Technoxian World Cup 2024</b> 1st Runner-Up · RC Electric Car Racing</span></button></li>
+            <li><button type="button" data-i="3" data-cap="UEM Tech Utopia · Death Race" data-sub="1st Prize · 2025" data-lg="assets/achievements/a03-l.webp" aria-label="View photo: UEM Tech Utopia · Death Race"><img src="assets/achievements/a03.webp" width="640" height="481" alt="UEM Tech Utopia · Death Race — 1st Prize · 2025" loading="lazy" decoding="async"><span><b>UEM Tech Utopia · Death Race</b> 1st Prize · 2025</span></button></li>
+            <li><button type="button" data-i="4" data-cap="InnoSpark · Chandigarh University × IEEE" data-sub="3rd Place · 2024" data-lg="assets/achievements/a04-l.webp" aria-label="View photo: InnoSpark · Chandigarh University × IEEE"><img src="assets/achievements/a04.webp" width="635" height="640" alt="InnoSpark · Chandigarh University × IEEE — 3rd Place · 2024" loading="lazy" decoding="async"><span><b>InnoSpark · Chandigarh University × IEEE</b> 3rd Place · 2024</span></button></li>
+            <li><button type="button" data-i="5" data-cap="Team Nemesis Robotics" data-sub="Trophies on the shirt" data-lg="assets/achievements/a05-l.webp" aria-label="View photo: Team Nemesis Robotics"><img src="assets/achievements/a05.webp" width="480" height="640" alt="Team Nemesis Robotics — Trophies on the shirt" loading="lazy" decoding="async"><span><b>Team Nemesis Robotics</b> Trophies on the shirt</span></button></li>
+            <li><button type="button" data-i="6" data-cap="Robowar arena" data-sub="Team celebration" data-lg="assets/achievements/a06-l.webp" aria-label="View photo: Robowar arena"><img src="assets/achievements/a06.webp" width="640" height="640" alt="Robowar arena — Team celebration" loading="lazy" decoding="async"><span><b>Robowar arena</b> Team celebration</span></button></li>
+            <li><button type="button" data-i="7" data-cap="Innovative Bharat · IIC Regional Meet" data-sub="Amity University Rajasthan · 2023" data-lg="assets/achievements/a07-l.webp" aria-label="View photo: Innovative Bharat · IIC Regional Meet"><img src="assets/achievements/a07.webp" width="640" height="480" alt="Innovative Bharat · IIC Regional Meet — Amity University Rajasthan · 2023" loading="lazy" decoding="async"><span><b>Innovative Bharat · IIC Regional Meet</b> Amity University Rajasthan · 2023</span></button></li>
+            <li><button type="button" data-i="8" data-cap="Winner's trophy" data-sub="Night of the finals" data-lg="assets/achievements/a08-l.webp" aria-label="View photo: Winner's trophy"><img src="assets/achievements/a08.webp" width="455" height="640" alt="Winner's trophy — Night of the finals" loading="lazy" decoding="async"><span><b>Winner's trophy</b> Night of the finals</span></button></li>
+            <li><button type="button" data-i="9" data-cap="Technoxian World Cup 2024" data-sub="International finalist" data-lg="assets/achievements/a09-l.webp" aria-label="View photo: Technoxian World Cup 2024"><img src="assets/achievements/a09.webp" width="512" height="640" alt="Technoxian World Cup 2024 — International finalist" loading="lazy" decoding="async"><span><b>Technoxian World Cup 2024</b> International finalist</span></button></li>
+            <li><button type="button" data-i="10" data-cap="Plaques & medals" data-sub="The shelf keeps growing" data-lg="assets/achievements/a10-l.webp" aria-label="View photo: Plaques & medals"><img src="assets/achievements/a10.webp" width="640" height="481" alt="Plaques & medals — The shelf keeps growing" loading="lazy" decoding="async"><span><b>Plaques &amp; medals</b> The shelf keeps growing</span></button></li>
+            <li><button type="button" data-i="11" data-cap="Team with the winning cheque" data-sub="Arena night" data-lg="assets/achievements/a11-l.webp" aria-label="View photo: Team with the winning cheque"><img src="assets/achievements/a11.webp" width="640" height="480" alt="Team with the winning cheque — Arena night" loading="lazy" decoding="async"><span><b>Team with the winning cheque</b> Arena night</span></button></li>
+            <li><button type="button" data-i="12" data-cap="Presenting IV Drip Level Alert Indicator" data-sub="IoT healthcare prototype" data-lg="assets/achievements/a12-l.webp" aria-label="View photo: Presenting IV Drip Level Alert Indicator"><img src="assets/achievements/a12.webp" width="640" height="427" alt="Presenting IV Drip Level Alert Indicator — IoT healthcare prototype" loading="lazy" decoding="async"><span><b>Presenting IV Drip Level Alert Indicator</b> IoT healthcare prototype</span></button></li>
+            <li><button type="button" data-i="13" data-cap="Gold & silver medals" data-sub="Techutopia · Sangram '25" data-lg="assets/achievements/a13-l.webp" aria-label="View photo: Gold & silver medals"><img src="assets/achievements/a13.webp" width="480" height="640" alt="Gold & silver medals — Techutopia · Sangram '25" loading="lazy" decoding="async"><span><b>Gold &amp; silver medals</b> Techutopia · Sangram '25</span></button></li>
+            <li><button type="button" data-i="14" data-cap="AVISHKAR" data-sub="2nd Runner-Up trophy" data-lg="assets/achievements/a14-l.webp" aria-label="View photo: AVISHKAR"><img src="assets/achievements/a14.webp" width="483" height="640" alt="AVISHKAR — 2nd Runner-Up trophy" loading="lazy" decoding="async"><span><b>AVISHKAR</b> 2nd Runner-Up trophy</span></button></li>
+            <li><button type="button" data-i="15" data-cap="Two trophies" data-sub="Held high at the track" data-lg="assets/achievements/a15-l.webp" aria-label="View photo: Two trophies"><img src="assets/achievements/a15.webp" width="480" height="640" alt="Two trophies — Held high at the track" loading="lazy" decoding="async"><span><b>Two trophies</b> Held high at the track</span></button></li>
+            <li><button type="button" data-i="16" data-cap="Innovation stall" data-sub="The team and the prototype" data-lg="assets/achievements/a16-l.webp" aria-label="View photo: Innovation stall"><img src="assets/achievements/a16.webp" width="640" height="480" alt="Innovation stall — The team and the prototype" loading="lazy" decoding="async"><span><b>Innovation stall</b> The team and the prototype</span></button></li>
+            <li><button type="button" data-i="17" data-cap="Silver at Technoxian" data-sub="World Robotics Championship" data-lg="assets/achievements/a17-l.webp" aria-label="View photo: Silver at Technoxian"><img src="assets/achievements/a17.webp" width="480" height="640" alt="Silver at Technoxian — World Robotics Championship" loading="lazy" decoding="async"><span><b>Silver at Technoxian</b> World Robotics Championship</span></button></li>
+            <li><button type="button" data-i="18" data-cap="The whole squad" data-sub="Podium finish" data-lg="assets/achievements/a18-l.webp" aria-label="View photo: The whole squad"><img src="assets/achievements/a18.webp" width="640" height="480" alt="The whole squad — Podium finish" loading="lazy" decoding="async"><span><b>The whole squad</b> Podium finish</span></button></li>
+            <li><button type="button" data-i="19" data-cap="Plaque and medal" data-sub="Recognition" data-lg="assets/achievements/a19-l.webp" aria-label="View photo: Plaque and medal"><img src="assets/achievements/a19.webp" width="640" height="561" alt="Plaque and medal — Recognition" loading="lazy" decoding="async"><span><b>Plaque and medal</b> Recognition</span></button></li>
+            <li><button type="button" data-i="20" data-cap="Into the arena" data-sub="Robot on the move" data-lg="assets/achievements/a20-l.webp" aria-label="View photo: Into the arena"><img src="assets/achievements/a20.webp" width="640" height="640" alt="Into the arena — Robot on the move" loading="lazy" decoding="async"><span><b>Into the arena</b> Robot on the move</span></button></li>
+            <li><button type="button" data-i="21" data-cap="Team Nemesis Robotics" data-sub="Trophies in hand" data-lg="assets/achievements/a21-l.webp" aria-label="View photo: Team Nemesis Robotics"><img src="assets/achievements/a21.webp" width="480" height="640" alt="Team Nemesis Robotics — Trophies in hand" loading="lazy" decoding="async"><span><b>Team Nemesis Robotics</b> Trophies in hand</span></button></li>
+            <li><button type="button" data-i="22" data-cap="Techutopia gold medal" data-sub="UEM" data-lg="assets/achievements/a22-l.webp" aria-label="View photo: Techutopia gold medal"><img src="assets/achievements/a22.webp" width="480" height="640" alt="Techutopia gold medal — UEM" loading="lazy" decoding="async"><span><b>Techutopia gold medal</b> UEM</span></button></li>
+            <li><button type="button" data-i="23" data-cap="RISE 2.0 · Rajasthan Startup Awards & Expo" data-sub="Maker's Carnival" data-lg="assets/achievements/a23-l.webp" aria-label="View photo: RISE 2.0 · Rajasthan Startup Awards & Expo"><img src="assets/achievements/a23.webp" width="640" height="360" alt="RISE 2.0 · Rajasthan Startup Awards & Expo — Maker's Carnival" loading="lazy" decoding="async"><span><b>RISE 2.0 · Rajasthan Startup Awards &amp; Expo</b> Maker's Carnival</span></button></li>
+            <li><button type="button" data-i="24" data-cap="Wall of plaques" data-sub="Competition results" data-lg="assets/achievements/a24-l.webp" aria-label="View photo: Wall of plaques"><img src="assets/achievements/a24.webp" width="640" height="360" alt="Wall of plaques — Competition results" loading="lazy" decoding="async"><span><b>Wall of plaques</b> Competition results</span></button></li>
+            <li><button type="button" data-i="25" data-cap="Plaque of honour" data-sub="Recognition" data-lg="assets/achievements/a25-l.webp" aria-label="View photo: Plaque of honour"><img src="assets/achievements/a25.webp" width="480" height="640" alt="Plaque of honour — Recognition" loading="lazy" decoding="async"><span><b>Plaque of honour</b> Recognition</span></button></li>
+          </ul>
+        </div>
+
         <ol class="ledger" id="ledger">
           <li class="l-row silver reveal" data-year="2026"><span class="l-year">2026</span><span class="l-medal" aria-hidden="true">🥈</span><span class="l-main"><strong>ICAHTE — UEM Jaipur</strong><small>Healthcare Technologies &amp; Engineering Conference</small></span><span class="l-result">2nd Prize</span></li>
           <li class="l-row other reveal" data-year="2026"><span class="l-year">2026</span><span class="l-medal" aria-hidden="true">🏆</span><span class="l-main"><strong>Techfest — IIT Bombay, RoboWars</strong><small>Represented Team Nemesis Robotics &times; Team Xenon</small></span><span class="l-result">Representation</span></li>
@@ -568,7 +641,18 @@
 
     <!-- ========================= CONTACT ========================= -->
     <section class="section contact" id="contact">
-      <div class="beam-wrap" aria-hidden="true"><span class="beam"></span><span class="moon-signal"><span class="sig-disc"><svg class="sig-bat" viewBox="0 0 200 100"><use href="#bat"/></svg></span></span></div>
+      <div class="logo-wrap" aria-hidden="true">
+        <div class="shw3d" role="img" aria-label="SHW logo">
+          <svg width="0" height="0" style="position:absolute"><path id="shw-letters" d="M144 158H104L96 166V192L104 200H136L144 208V234L136 242H96M164 151V249M212 151V249M164 200H212M232 151L247 242L268 180L289 242L304 151"/></svg>
+          <div class="shw-tilt"><div class="shw-body">
+            <i class="shw-ring"></i>
+            <i class="shw-orbit" style="inset:3%;--x:74deg;--y:-12deg;--t:6s;--s:16px;--c:#4cc9ff;--d:0s"><b></b></i>
+            <i class="shw-orbit" style="inset:-4%;--x:68deg;--y:35deg;--t:10s;--s:12px;--c:#ffb86b;--d:-3s"><b></b></i>
+            <i class="shw-orbit" style="inset:8%;--x:70deg;--y:-48deg;--t:8s;--s:10px;--c:#b79cff;--d:-5s"><b></b></i>
+            <i class="shw-orbit" style="inset:-12%;--x:80deg;--y:8deg;--t:16s;--s:20px;--c:#5ee6b5;--d:-9s"><b></b></i>
+          </div></div>
+        </div>
+      </div>
       <div class="container contact-inner">
         <p class="kicker"><span class="num">007</span> Signal</p>
         <h2 class="contact-title">Light the <span class="grad">signal</span>.</h2>
@@ -587,7 +671,7 @@
           <li><span>Jaipur, India &middot; open to relocate</span></li>
         </ul>
       </div>
-      <span class="skyline skyline-lg" data-skyline="contact" aria-hidden="true"></span>
+      <span class="skyline skyline-lg" aria-hidden="true"></span>
     </section>
   </main>
 
