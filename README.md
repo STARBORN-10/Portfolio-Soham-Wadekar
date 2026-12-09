@@ -23,18 +23,22 @@
 ---
 
 ## 🚀 Project Layout
-- `index.html` — one page, "Gotham above the stars": a Bat-signal hero with the portrait, a flagship **Job Application Autopilot** demo (player, chapter list, v1-vs-v2 table, animated five-step flow), a **3D star map** where every project is a planet orbiting the signal (with the plain project index below it), a typographic skills table, experience, honors ledger, certifications and a "Light the signal" contact scene. SEO/social meta and JSON-LD `Person` data included.
-- `styles.css` — design system: Big Shoulders Display + Chakra Petch + Geist, signal yellow (`--hl`) on blue-black, chamfered corners, HUD details, skyline silhouettes. Fallback styles for `.no-webgl` and `.fx-off`.
-- `cosmos.js` — the 3D layer (three.js r160, vendored in `assets/vendor/`, no CDN): a scroll-driven starfield / nebula / ringed planet / asteroid belt behind the page, and the interactive project star map (hover, click, drag to tilt, category filter dimming). No WebGL or a failed import falls back to the plain page; reduced motion or the header **FX** toggle renders a static frame.
-- `script.js` — custom video player with chapters, **floating mini-player** while the demo plays, FX toggle, intro flicker, HUD clock, generated skyline, project filters, accessible case-study modals (focus trap, `#project-<id>` deep links), scroll-driven flow animation, hero parallax and a **Ctrl/Cmd + K** quick-jump palette. Honors `prefers-reduced-motion`.
-- `assets/` — `job-autopilot-demo.mp4` (the demo, `preload="none"` so it only downloads on play), `demo-poster.webp`, `chapters/ch1-9.webp`, WebP portraits and the 1200×630 `og-image.jpg`.
+- `index.html` — one page, "a whole new universe": the portrait dissolves into sky-blue particles in front of a glowing orb, a flagship **Job Application Autopilot** demo (player, chapters, v1-vs-v2 table, animated flow), a **3D constellation** of every project and repository, a "More from the lab" repo grid, a **3D photo river** of competition moments streaming between striped hazard rails (with a lightbox), a toolkit marquee with logos, experience, honors ledger, certifications and a contact scene with a 3D spinning SHW logo. SEO/social meta and JSON-LD `Person` data included.
+- `styles.css` — design system: Big Shoulders Display + Chakra Petch + Geist, sky blue (`--hl`) on space-black, chamfered glass cards, orbit rings, animated rails. Fallbacks for `.no-webgl` and `.fx-off`.
+- `cosmos.js` — the 3D layer (three.js r160, vendored in `assets/vendor/`, no CDN): scroll-driven starfield / nebulae / **spiral galaxy** behind the page, with a **pulsar** far beyond it that swells as you scroll toward the end; the **hero portrait** (alpha-cut photo + particles sampled from its own pixels, dissolve front follows the pointer); the **constellation** (an armillary globe: flagship at the core, case studies on an inner shell, repositories on an outer one, linked by shared technology; hover traces connections, click opens the case study or GitHub repo, drag rotates, category filters dim nodes); the **achievement photo river** (two parallax streams of framed photos, all visible at once; hover slows and enlarges, drag to scrub). No WebGL → plain page and a scrolling photo strip; reduced motion or the header FX toggle → static frames.
+- `script.js` — custom video player with chapters, floating mini-player, FX toggle, intro, HUD clock, filters, case-study modals (`#project-<id>` deep links), photo lightbox, scroll-driven flow animation, hero parallax and a **Ctrl/Cmd + K** palette.
+- `assets/` — `logos/*.svg` (simple-icons marks used by the marquee), `job-autopilot-demo.mp4` (the demo, `preload="none"` so it only downloads on play), `demo-poster.webp`, `chapters/ch1-9.webp`, `me-*.webp` (the cut-out portrait, from a transparent PNG), `achievements/aNN.webp` (belt textures) and `aNN-l.webp` (lightbox size), and the 1200×630 `og-image.jpg`.
 - `dev-server.mjs` — tiny local server with HTTP Range support (needed to seek in the video). `python -m http.server` does **not** work for the video.
 - `_archive/` — original PNG sources and the matting script; excluded from deployment via `.vercelignore`.
 - `vercel.json` — security and cache headers.
 
 **Run locally:** `node dev-server.mjs` then open http://127.0.0.1:8765
 
-**Adding a project:** add a card in `index.html` (with a `data-id`) and a matching entry in `projectDatabase` in `script.js`; it then shows up in the modal, the deep links, the Ctrl+K palette and (as a new planet, up to 7 orbit slots) the star map automatically.
+**Adding an achievement photo:** put `aNN.webp` and `aNN-l.webp` in `assets/achievements/` and add one `<li>` to `.belt-list` in `index.html` (copy an existing one; caption lives in its `data-cap` / `data-sub`).
+
+**Adding a project (full case study):** add a card in `index.html` (with a `data-id` and `data-category`) and a matching entry in `projectDatabase` in `script.js`; it then shows up in the modal, the deep links, the Ctrl+K palette and the constellation automatically.
+
+**Adding a repository:** add one `<li>` to `#repoList` in `index.html` (copy an existing one). `data-cat` is `ai`, `data`, `iot` or `other`; `data-tags` is a comma list. Repos that share a tag are linked in the constellation, so reuse tags like `llm`, `cv`, `sql`, `automation`.
 
 ---
 
