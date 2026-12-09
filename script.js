@@ -1,6 +1,6 @@
 /**
  * SOHAM WADEKAR — PORTFOLIO
- * FX toggle · intro · HUD · skyline · header · demo player with chapters ·
+ * FX toggle · intro · HUD · header · demo player with chapters ·
  * filters · case-study modals (deep-linkable) · Ctrl/Cmd+K palette.
  * The 3D cosmos lives in cosmos.js and talks to this file via window events
  * ('fx', 'signal', 'projectfilter') and window.openProjectModal.
@@ -45,33 +45,6 @@ document.addEventListener('DOMContentLoaded', () => {
     tick(); setInterval(() => { if (!document.hidden) tick(); }, 1000);
   }
 
-  // Gotham skyline silhouettes, drawn once from a seeded random so each strip is stable
-  $$('[data-skyline]').forEach(el => {
-    let seed = [...el.dataset.skyline].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) >>> 0;
-    const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
-    const W = 1600, H = 260;
-    const layer = (cls, minH, maxH, minW, maxW, windows) => {
-      let x = -20, out = '', wins = '';
-      while (x < W + 20) {
-        const w = Math.round(minW + rnd() * (maxW - minW)), h = Math.round(minH + rnd() * (maxH - minH));
-        const y = H - h;
-        let d = `M${x} ${H}V${y}`;
-        const roof = rnd();
-        if (roof < 0.22) d += `h${Math.round(w * 0.2)}v-${14 + Math.round(rnd() * 16)}h${Math.round(w * 0.12)}v14h${Math.round(w * 0.68)}`;
-        else if (roof < 0.4) d += `l${Math.round(w / 2)} -${10 + Math.round(rnd() * 12)}l${Math.round(w / 2)} 10`;
-        else if (roof < 0.5) d += `h${Math.round(w * 0.45)}v-${28 + Math.round(rnd() * 30)}h3v28h${Math.round(w * 0.55) - 3}`;
-        else d += `h${w}`;
-        out += d + `V${H}Z`;
-        if (windows && h > 70) {
-          for (let k = 0; k < 4; k++) if (rnd() < 0.55) wins += `<rect class="win" x="${x + 6 + Math.round(rnd() * (w - 16))}" y="${y + 10 + Math.round(rnd() * (h - 30))}" width="3" height="4" style="animation-delay:${(rnd() * 4).toFixed(2)}s"/>`;
-        }
-        x += w - Math.round(rnd() * 6);
-      }
-      return `<path class="${cls}" d="${out}"/>${wins}`;
-    };
-    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${layer('far', 70, 190, 34, 80, true)}${layer('near', 36, 110, 46, 120, false)}</svg>`;
-  });
-
   // reticle follows the pointer on fine pointers
   const reticle = $('#reticle');
   if (reticle && finePointer.matches) {
@@ -89,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $('#signalBtn')?.addEventListener('click', () => {
     root.classList.add('signal-on');
     window.dispatchEvent(new CustomEvent('signal'));
-    showToast('Signal lit. Gotham is listening.');
+    showToast('Signal lit. Transmission open.');
     setTimeout(() => openContactModal(), reduceMotion.matches ? 0 : 900);
     setTimeout(() => root.classList.remove('signal-on'), 2600);
   });
@@ -356,6 +329,32 @@ document.addEventListener('DOMContentLoaded', () => {
     const first = items[0], last = items[items.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+
+  /* ---------- 9b. PHOTO BELT LIGHTBOX (the belt itself is drawn in cosmos.js) ---------- */
+  const lightbox = $('#lightbox');
+  const photos = $$('.belt-list button');
+  let lbIndex = 0;
+  function showPhoto(i) {
+    lbIndex = (i + photos.length) % photos.length;
+    const b = photos[lbIndex];
+    $('#lightboxImg').src = b.dataset.lg;
+    $('#lightboxImg').alt = `${b.dataset.cap} — ${b.dataset.sub}`;
+    $('#lightboxTitle').textContent = b.dataset.cap;
+    $('#lightboxSub').textContent = b.dataset.sub;
+    $('#lightboxCount').textContent = `${lbIndex + 1} / ${photos.length}`;
+  }
+  const openPhoto = i => { showPhoto(i); openDialog(lightbox, $('#lightboxClose')); };
+  window.openAchievement = n => { const i = photos.findIndex(b => +b.dataset.i === n); if (i >= 0) openPhoto(i); };
+  photos.forEach((b, i) => b.addEventListener('click', () => openPhoto(i)));
+  $('#lightboxClose')?.addEventListener('click', () => closeDialog(lightbox));
+  $('#lightboxPrev')?.addEventListener('click', () => showPhoto(lbIndex - 1));
+  $('#lightboxNext')?.addEventListener('click', () => showPhoto(lbIndex + 1));
+  lightbox?.addEventListener('click', e => { if (e.target === lightbox) closeDialog(lightbox); });
+  document.addEventListener('keydown', e => {
+    if (!lightbox?.classList.contains('open')) return;
+    if (e.key === 'ArrowLeft') showPhoto(lbIndex - 1);
+    else if (e.key === 'ArrowRight') showPhoto(lbIndex + 1);
   });
 
   /* ---------- 10. CASE STUDIES (deep link: #project-<id>) ---------- */
@@ -655,3 +654,18 @@ document.addEventListener('DOMContentLoaded', () => {
     else if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); openPalette(); }
   });
 });
+
+/* ---------- 3D SHW logo (contact): stacked SVG layers, tilts toward the pointer ---------- */
+(() => {
+  const box = document.querySelector('.shw3d'); if (!box) return;
+  const body = box.querySelector('.shw-body'), tilt = box.querySelector('.shw-tilt');
+  const DEPTH = 10;
+  for (let i = 0; i < DEPTH; i++) {
+    const color = i === DEPTH - 1 ? '#f4f7ff' : `hsl(199 90% ${18 + i * 3}%)`;
+    body.insertAdjacentHTML('beforeend', `<svg class="shw-layer" viewBox="0 0 400 400" style="stroke:${color};transform:translateZ(${i * 3}px)"><use href="#shw-letters"/></svg>`);
+  }
+  const sec = box.closest('.contact'); let on = false, rq = false, px = 0, py = 0;
+  new IntersectionObserver(([en]) => { on = en.isIntersecting; }).observe(sec);
+  const apply = () => { rq = false; const r = box.getBoundingClientRect(); const x = Math.max(-1, Math.min(1, (px - r.left) / r.width - 0.5)), y = Math.max(-1, Math.min(1, (py - r.top) / r.height - 0.5)); tilt.style.transform = `rotateY(${x * 30}deg) rotateX(${-y * 30}deg)`; };
+  addEventListener('pointermove', e => { if (!on || e.pointerType === 'touch') return; px = e.clientX; py = e.clientY; if (!rq) { rq = true; requestAnimationFrame(apply); } }, { passive: true });
+})();
